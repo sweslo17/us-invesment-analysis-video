@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-30",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7297.49,
+      "overnight_pct": 1.6,
+      "drivers": [
+        "標普500上一交易日（11/27，黑五早收盤）大漲1.60%收7297.49點，晶片股領軍的全球同步反彈延續了整個交易日。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24129.5,
+      "overnight_pct": 2.33,
+      "drivers": [
+        "那斯達克飆升2.33%至24129.50點，科技股漲勢最猛，VIX同步重挫。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50774.94,
+      "overnight_pct": 1.18,
+      "drivers": [
+        "道瓊上漲1.18%收50774.94點，非科技類股同步跟漲。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2750.3,
+      "overnight_pct": 1.73,
+      "drivers": [
+        "羅素兩千上漲1.73%至2750.30點，中小型股同步受惠風險偏好回升。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約32.5%，波動目標槓桿約0.46倍，3倍槓桿的年化波動耗損約47.4%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約43.6%，四大指數裡最高，合理槓桿被壓到最低、約0.34倍，3倍槓桿的年化波動耗損逼近85.4%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約26.5%，合理槓桿約0.57倍，3倍槓桿的年化波動耗損約31.7%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約31.1%，合理槓桿約0.48倍，3倍槓桿的年化波動耗損約43.5%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "broad"
+  },
+  "items": [
+    {
+      "headline": "黑五大反攻才一天，今天期貨四大指數全面小幅回吐",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "標普、那斯達克、道瓊、羅素兩千期貨今天盤前分別小跌0.36%、0.16%、0.22%、0.13%，VIX續跌1.01%回落到23.57，較上週高點35.89明顯降溫但仍處於偏高區間。對一般投資人來說，這是黑五那波猛烈反彈後正常的獲利了結，不代表反彈行情已經結束，但也別把一天的噴出當成風險已經解除。",
+      "sources": []
+    },
+    {
+      "headline": "亞股接棒再加碼，南韓KOSPI單日再噴逾6%",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "隔夜南韓KOSPI大漲6.33%、台灣加權漲5.14%、日經漲2.30%，是黑五那波晶片股反彈之後更大的一波加碼買盤，歐股同步走高。對一般投資人來說，這波買氣不是美股一天的情緒反彈，而是全球資金這幾天持續跟著晶片股敘事加碼，但漲多之後同樣會有回檔風險。",
+      "sources": []
+    },
+    {
+      "headline": "10年期公債殖利率彈回4.94%，higher-for-longer沒被黑五音樂蓋過去",
+      "horizon": "LT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "10年期公債殖利率今天跳升1.82%來到4.94%，一舉收復前幾天從高檔滑落到4.85%的喘息空間，期貨隱含12月再升一碼的機率已接近完全反映。對一般投資人來說，不管股市怎麼反彈，利率維持高檔這個長期背景沒有改變，12月8到9日FOMC前的非農數據會是下一個真正的檢驗點。",
+      "sources": []
+    },
+    {
+      "headline": "反彈集中在晶片股，微軟等權值股仍是指數最大拖油瓶",
+      "horizon": "ST",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "拆解標普成分股貢獻，近三個交易日輝達、博通、特斯拉貢獻指數正值，但微軟倒扣約0.037個百分點、是最大拖累，蘋果、Alphabet、亞馬遜同步收黑。對一般投資人來說，這波反彈雖然猛，但依然是少數晶片股在扛，不是雨露均霑的全面性行情。",
+      "sources": []
+    },
+    {
+      "headline": "本週行事曆滿檔：黃仁勳聽證、非農、FOMC排隊而來",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "12月1日ISM製造業PMI、黃仁勳原訂12月3日出席參議院銀行委員會公開聽證（媒體報導日期仍待最終確認）、12月4日非農就業報告、12月8到9日FOMC決策，排成這幾週最密集的一週。對一般投資人來說，這週任何一個環節意外，都可能讓現在這波樂觀的反彈情緒重新受考驗。",
+      "sources": []
+    }
+  ],
+  "catalysts": [
+    "今天（Cyber Monday）：Adobe預估今年網路消費挑戰150億美元、刷新紀錄，美股今天恢復正常時間收盤。",
+    "12/1（週二）：11月ISM製造業PMI公布，是FOMC前第一塊硬數據拼圖。",
+    "12/3（週四，日期待最終確認）：黃仁勳出席參議院銀行委員會公開聽證，說明出口管制與國安疑慮。",
+    "12/4（週五）：11月非農就業報告，FOMC前最後一塊硬數據拼圖。",
+    "12/8-9：FOMC決策會議，期貨隱含再升一碼的機率已逼近完全反映。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "黑五反攻才一天，殖利率又衝回4.94%"
+}

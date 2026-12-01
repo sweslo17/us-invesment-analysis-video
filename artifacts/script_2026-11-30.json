@@ -1,0 +1,110 @@
+{
+  "segments": [
+    {
+      "kind": "card",
+      "vo": "大家剁手買東西，大盤卻剁手賣期貨。",
+      "headline": "大家剁手買\n大盤剁手賣",
+      "tag": "剁手日"
+    },
+    {
+      "kind": "chart",
+      "vo": "南韓KOSPI最新一盤狂飆6.33%，台灣加權漲5.14%，日經漲2.30%，連假期間的晶片股熱潮，亞股接著美股的棒子繼續加碼買，不是反彈一天就收手。",
+      "chart_id": "c1",
+      "title": "亞股接棒噴",
+      "stat": "+6.33%",
+      "stat_label": "南韓KOSPI"
+    },
+    {
+      "kind": "chart",
+      "vo": "標普期貨跌0.36%，那指期貨跌0.16%，道瓊期貨跌0.22%，羅素兩千期貨跌0.13%，四大期貨集體小幅回吐，VIX小跌1.01%回落到23.57，情緒還算穩。",
+      "chart_id": "c2",
+      "title": "期貨小縮手",
+      "stat": "-0.36%",
+      "stat_label": "標普期貨"
+    },
+    {
+      "kind": "bignum",
+      "vo": "10年期公債殖利率彈回4.94%，三天前才剛從4.85%喘口氣。higher-for-longer沒被黑五掌聲蓋過去，12月升息幾乎板上釘釘。",
+      "value": "4.94%",
+      "label": "10年期殖利率",
+      "context": "黑五才剛歡呼完"
+    },
+    {
+      "kind": "split",
+      "vo": "費城半導體ETF再衝2.01%，輝達、超微續強……但微軟三天跌0.63%，是指數最大拖油瓶，蘋果、谷歌、亞馬遜通通還沒反彈回來。",
+      "title": "漲得不公平",
+      "top": {
+        "label": "晶片股",
+        "text": "SOXL再噴",
+        "stat": "+2.01%",
+        "tone": "good"
+      },
+      "bottom": {
+        "label": "權值股",
+        "text": "微軟落後",
+        "stat": "-0.63%",
+        "tone": "bad"
+      }
+    },
+    {
+      "kind": "chart",
+      "vo": "這週行事曆滿檔，12/1ISM製造業PMI先探路，12/3黃仁勳赴參議院聽證，12/4非農報告登場，12/8到9FOMC拍板，期貨隱含升息機率逼近100%。",
+      "chart_id": "c3",
+      "title": "本週重頭戲",
+      "stat": "12/4",
+      "stat_label": "非農報告"
+    },
+    {
+      "kind": "card",
+      "vo": "行情像遛狗，繩子早晚會拉緊。",
+      "headline": "行情像遛狗\n繩子早晚拉緊",
+      "tag": "科斯托蘭尼 不知道有沒有說過"
+    }
+  ],
+  "charts": [
+    {
+      "id": "c1",
+      "module": "global_equity_overnight",
+      "params": {}
+    },
+    {
+      "id": "c2",
+      "module": "index_overnight_grid",
+      "params": {}
+    },
+    {
+      "id": "c3",
+      "module": "catalyst_timeline",
+      "params": {
+        "events": [
+          {
+            "date": "12/1",
+            "label": "ISM製造業PMI",
+            "highlight": false
+          },
+          {
+            "date": "12/3",
+            "label": "黃仁勳參議院聽證",
+            "highlight": true
+          },
+          {
+            "date": "12/4",
+            "label": "11月非農報告",
+            "highlight": true
+          },
+          {
+            "date": "12/8-9",
+            "label": "FOMC決策日",
+            "highlight": true
+          }
+        ]
+      }
+    }
+  ],
+  "coverage_gaps": [],
+  "gags": [
+    "開場用『剁手』雙關：網購剁手跟大盤獲利了結的剁手手勢",
+    "晶片股狂飆vs微軟拖油瓶的冷面反差，用……停頓做punchline",
+    "10年期殖利率擬人化『沒被黑五掌聲蓋過去』，吐槽利率故事沒被忽略"
+  ]
+}
