@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-02",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7404.2,
+      "overnight_pct": 0.9,
+      "drivers": [
+        "標普500上一交易日（12/1，週二）收7404.20點，上漲0.90%，科技與晶片股領漲，但盤後Marvell疲軟財測與殖利率飆升替反彈氣勢添了變數。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24800.05,
+      "overnight_pct": 1.38,
+      "drivers": [
+        "那斯達克收24800.05點，大漲1.38%，AI反彈延續，科技與半導體領漲。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50935.33,
+      "overnight_pct": 0.27,
+      "drivers": [
+        "道瓊收50935.33點，小漲0.27%，非科技類股漲勢相對溫和。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2766.06,
+      "overnight_pct": 0.52,
+      "drivers": [
+        "羅素兩千收2766.06點，上漲0.52%，中小型股跟上但漲幅不及那指。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約32.2%，波動目標槓桿約0.47倍，3倍槓桿的年化波動耗損約46.8%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約43.2%，四大指數裡最高，合理槓桿被壓到最低、約0.35倍，3倍槓桿的年化波動耗損逼近83.8%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約26.3%，合理槓桿約0.57倍，3倍槓桿的年化波動耗損約31.1%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約30.7%，合理槓桿約0.49倍，3倍槓桿的年化波動耗損約42.4%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "mixed"
+  },
+  "items": [
+    {
+      "headline": "老黃密室交代完，國會說不滿意，明天公開場合繼續審",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "黃仁勳昨天（12/1）赴眾議院外交、情報、中國問題特別委員會進行閉門作證，開場聲明否認提供敏感資訊給Alice Huang，但承認與她有互動；據報導國會議員認為說明『不夠滿意』，明天（12/3）他將與商務部長盧特尼克一起出席參議院銀行委員會公開聽證。對一般投資人來說，這場風暴還沒落幕，公開聽證才是市場真正要看的裁判。",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/technology/2026/12/01/read-jensen-huangs-opening-statement-capitol-hill-investigators/"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+        }
+      ]
+    },
+    {
+      "headline": "伊朗在霍爾木茲布雷擊中油輪，布倫特衝上95美元，10年期殖利率彈破5%",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "伊朗據報在霍爾木茲海峽布雷擊中多艘油輪，布倫特原油彈升到95美元附近，帶動10年期公債殖利率單日跳升2.66%來到5.05%，直接坐實這幾個月『通膨與地緣風險同步升溫』的既有脈絡。對一般投資人來說，油價與利率同步走高，意味著通膨降溫的故事還沒真正驗證，12月升息的理由又多了一條。",
+      "sources": [
+        {
+          "url": "https://www.polyestertime.com/us-iran-war-oil-brent-96-wti-87-analysis/"
+        },
+        {
+          "url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil"
+        }
+      ]
+    },
+    {
+      "headline": "Marvell財測讓晶片股心情降溫，亞股晶片供應鏈也跟著分裂",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "Marvell公布的財測不如預期，拖累美光、超微等AI晶片股盤前走弱；隔夜南韓KOSPI逆勢上漲0.72%，台灣加權指數卻重挫0.86%，『窄且不穩』這條線今天換了地域版本的分裂。對一般投資人來說，AI族群的樂觀從來不是一致的，同一則財報在不同市場可以引發完全相反的情緒。",
+      "sources": [
+        {
+          "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+        }
+      ]
+    },
+    {
+      "headline": "期貨隱含12月政策利率4.18%，幾乎板上釘釘再升一碼",
+      "horizon": "LT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "期貨隱含12月政策利率來到4.18%，比現在3.88%再升約30個基點，市場幾乎已經把12月8-9日FOMC再升一碼當成定局；今天稍晚公布的11月ADP就業報告，是12月4日非農前的倒數第二塊硬數據拼圖。對一般投資人來說，不管股市怎麼反彈，higher-for-longer這個背景這幾個月都沒有真正鬆動。",
+      "sources": []
+    },
+    {
+      "headline": "連兩天反彈後，槓桿耗損的數學完全沒變",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 2,
+      "confidence": "confirmed",
+      "audience_value": "標普、那指連兩天收紅，但各指數已實現波動率仍維持高檔，3倍槓桿的年化波動耗損普遍落在三到八成之間。對一般投資人來說，反彈不會讓合理槓桿倍數瞬間提高，追高槓桿去搶這類反彈，承擔的波動耗損跟追高之前一樣高。",
+      "sources": []
+    }
+  ],
+  "catalysts": [
+    "今天（12/2）：美東上午8:15公布11月ADP就業報告。",
+    "12/3（週四）：黃仁勳、商務部長盧特尼克赴參議院銀行委員會公開聽證。",
+    "12/4（週五）：11月非農就業報告，FOMC前最後一塊硬數據拼圖。",
+    "12/8-9：FOMC決策會議，期貨隱含12月政策利率看向4.18%，幾乎完全反映再升一碼。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "霍爾木茲又挨雷，殖利率直接衝上5%"
+}
