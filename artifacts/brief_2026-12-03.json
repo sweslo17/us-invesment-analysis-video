@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-03",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7401.26,
+      "overnight_pct": -0.06,
+      "drivers": [
+        "標普500上一交易日（12/2，週三）收7401.26點，小跌0.06%，十大權值股裡輝達、微軟、博通等多檔逆勢收紅，但指數被科技以外類股的疲軟輕微拖累，波動不大。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24689.01,
+      "overnight_pct": -0.44,
+      "drivers": [
+        "那斯達克收24689.01點，跌0.44%，科技與通訊服務類股領跌，國會聽證懸念與Marvell疲軟財測的餘波持續壓抑晶片股情緒。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 51257.32,
+      "overnight_pct": 0.61,
+      "drivers": [
+        "道瓊收51257.32點，逆勢漲0.61%，醫療、必需消費、公用事業等非科技類股撐盤。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2781.24,
+      "overnight_pct": 0.55,
+      "drivers": [
+        "羅素兩千收2781.24點，漲0.55%，中小型股跟上非科技類股的穩健表現，漲幅略輸道瓊。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約32.2%，波動目標槓桿約0.47倍，3倍槓桿的年化波動耗損約46.6%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約43.1%，四大指數裡最高，合理槓桿被壓到最低、約0.35倍，3倍槓桿的年化波動耗損逼近83.4%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約26.4%，合理槓桿約0.57倍，3倍槓桿的年化波動耗損約31.3%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約30.7%，合理槓桿約0.49倍，3倍槓桿的年化波動耗損約42.5%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "broad"
+  },
+  "items": [
+    {
+      "headline": "密室說鬆口、書面寫翻供：黃仁勳今天上參議院對質",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "developing",
+      "audience_value": "黃仁勳前天（12/1）赴眾議院閉門作證，據報導部分議員認為他當場承認輝達晶片確實流向中國；但他昨天（12/2）公布的書面開場聲明卻否認這個說法，強調輝達「不相信」轉口商Megaspeed把晶片轉賣給中國、也不認為自己對Alice Huang提供過機密資訊。今天他將出席參議院銀行委員會公開聽證，兩個版本要當場對質。對一般投資人來說，這場治理風暴還沒有定論，公開聽證的實際問答才是市場要看的裁判。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+        }
+      ]
+    },
+    {
+      "headline": "亞股晶片鏈連六天反彈，美股期貨卻為聽證縮手",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "隔夜南韓KOSPI大漲3.45%、連續第六天反彈，日經漲1.61%、台灣加權漲2.39%，AI供應鏈這端情緒明顯偏多；但今天美股四大期貨全面翻黑（那斯達克期貨跌1.49%最深），反映市場對今天聽證結果的不確定性。對一般投資人來說，『窄且不穩』這條線今天換了地域版本的分裂——同一則新聞，亞股先慶祝、美股本土先觀望。",
+      "sources": [
+        {
+          "url": "https://kotakneo.com/news/global-markets/asian-stock-market-today-nikkei-kospi-hang-seng"
+        },
+        {
+          "url": "https://www.globalbankingandfinance.com/asian-market-rebound-battles-sixth-day-nvidia-fed-loom-large/"
+        }
+      ]
+    },
+    {
+      "headline": "伊朗再傳霍爾木茲布雷擊中油輪，布蘭特頂在95美元附近",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "伊朗革命衛隊這週稍早再度宣稱有油輪在荷姆茲海峽觸雷起火，布蘭特原油維持在95美元附近的高檔；但多家分析師認為，由於波灣原油實際出口流量尚未真正受阻、加上市場預期2027年可能供過於求，這波攻擊帶來的是風險溢價，還不到供給實質中斷的程度。對一般投資人來說，油價撐在高檔會持續餵養通膨疑慮，是12月升息定價的背景之一，但還不必當成立即的供應危機。",
+      "sources": [
+        {
+          "url": "https://finscans.com/news/2026/12/02/brent-crude-hits-96-as-iran-reports-new-tanker-mine-strikes"
+        },
+        {
+          "url": "https://www.polyestertime.com/us-iran-war-oil-prices-13/"
+        }
+      ]
+    },
+    {
+      "headline": "ADP：11月民間新增7.6萬人，略優於預期但不足以讓Fed轉向",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "ADP昨天公布11月民間就業新增7.6萬人，略高於市場共識的7.5萬人但不如部分機構預期的8萬人，10月數字同步下修到6.7萬人。勞動市場仍在溫和成長、沒有明顯降溫，對一般投資人來說，這個結果不足以撼動市場對12月8-9日FOMC再升一碼的既有定價，明天（12/4）的非農就業報告才是最後一塊硬數據拼圖。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+        },
+        {
+          "url": "https://stockanalysis.com/news/adp-private-payrolls-november-2026/"
+        }
+      ]
+    },
+    {
+      "headline": "VIX單日跳升近11%，槓桿耗損的數學跟著更不利",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 2,
+      "confidence": "confirmed",
+      "audience_value": "VIX今天跳升10.7%來到20.36，已實現波動率同步墊在高檔，各指數3倍槓桿的年化波動耗損普遍落在三到八成之間。對一般投資人來說，聽證懸念加上油價躁動讓波動又往上走一格，這不是追高槓桿的好時機，承擔的耗損比平常更重。",
+      "sources": []
+    }
+  ],
+  "catalysts": [
+    "今天（12/3）：黃仁勳出席參議院銀行委員會公開聽證，國會議員先前稱他在閉門作證中鬆口承認晶片流向中國，他的書面聲明則否認這個說法。",
+    "12/4（週五）：11月非農就業報告，市場預期延續昨天ADP溫和但符合預期的基調，是FOMC前最後一塊硬數據拼圖。",
+    "12/8-9：FOMC決策會議，期貨隱含12月政策利率看向4.17%，幾乎完全反映再升一碼。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "黃仁勳今天上參議院，攤牌晶片流向"
+}
