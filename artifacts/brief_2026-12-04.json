@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-04",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7405.98,
+      "overnight_pct": 0.05,
+      "drivers": [
+        "標普500上一交易日（12/3，週四）收7405.98點，小漲0.05%，輝達一檔就貢獻了指數約0.04個百分點、占了當天漲幅近九成——黃仁勳當天正好出席參議院聽證，公司股價反而逆勢走高。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24773.02,
+      "overnight_pct": 0.33,
+      "drivers": [
+        "那斯達克收24773.02點，漲0.33%，科技類股報酬+1.84%是十一大類股最強，但通訊服務類股卻重摔1.75%，同一個AI故事內部還是分裂。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 51156.87,
+      "overnight_pct": -0.21,
+      "drivers": [
+        "道瓊收51156.87點，跌0.21%，金融（-1.07%）、能源（-1.27%）類股走弱，未能延續前一天非科技權值股撐盤的表現。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2778.7,
+      "overnight_pct": -0.09,
+      "drivers": [
+        "羅素兩千收2778.70點，小跌0.09%，中小型股同步偏弱。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約31.6%，波動目標槓桿約0.47倍，3倍槓桿的年化波動耗損約44.9%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約42.7%，四大指數裡最高，合理槓桿被壓到最低、約0.35倍，3倍槓桿的年化波動耗損逼近82.0%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約23.8%，合理槓桿約0.63倍，3倍槓桿的年化波動耗損約25.5%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約30.1%，合理槓桿約0.50倍，3倍槓桿的年化波動耗損約40.9%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "broad"
+  },
+  "items": [
+    {
+      "headline": "黃仁勳認了：晶片真的被走私到中國",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "黃仁勳昨天出席參議院銀行委員會公開聽證，被追問是否改變先前『沒有證據顯示晶片流向中國』的說法時，當庭鬆口：『很遺憾，我確實相信裝有我們晶片的電腦正在被走私。』華倫當場指控他說謊，委員會主席提姆·史考特也追問他是否改口；他仍堅持輝達本身與Megaspeed沒有直接違規，只是下游電腦廠商可能把整機轉賣到中國。對一般投資人來說，這是『窄且不穩』這條線裡，治理與出口管制風險第一次從『閉門說法兜不攏』走到本人公開承認的程度，後續會不會演變成具體罰則或更嚴格的出口管制，是接下來真正要看的。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties",
+          "ts": null
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+          "ts": null
+        },
+        {
+          "url": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "亞股晶片全面補跌，KOSPI重挫4.56%",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "developing",
+      "audience_value": "隔夜南韓KOSPI重挫4.56%、日經跌2.73%、台灣加權跌2.75%，晶片供應鏈權重最重的三個市場同步補跌，時間點緊接在黃仁勳聽證認了晶片走私之後；恆生跌1.17%、上海跌1.11%，歐股相對平穩。對一般投資人來說，這是晶片供應鏈對治理風暴最直接的一次反應，能否止穩要看今天美股本土開盤後的實際表現。",
+      "sources": []
+    },
+    {
+      "headline": "亞股倒成一片，美股期貨卻全面翻紅",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "標普期貨漲0.42%、那指期貨漲0.26%、道瓊期貨漲0.53%、羅素期貨漲0.17%，四大期貨同步翻紅，跟隔夜亞股的賣壓完全脫鉤；VIX昨天雖跳升9.54%來到20.21，仍遠低於月初一度衝上的35.89。對一般投資人來說，這是『窄且不穩』換了地域版本的新分裂——同一則新聞，亞股先倒、美股本土卻還算鎮定。",
+      "sources": []
+    },
+    {
+      "headline": "非農見真章，12月升息幾成定局",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "今天美東上午將公布11月非農就業報告，市場預期新增約9萬人上下，是12月8-9日FOMC前最後一塊硬數據拼圖；期貨隱含的12月政策利率已經看向4.185%，比現在3.88%再升約30個基點，幾乎等於把再升一碼當成定局。對一般投資人來說，除非今天數字大幅爆冷，否則升息路徑很難被翻轉。",
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/30/steady-jobs-to-keep-fed-focused-on-inflation",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "同一個AI故事，科技噴、通訊服務卻重摔",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 2,
+      "confidence": "confirmed",
+      "audience_value": "昨天十一大類股裡，科技類股逆勢大漲1.84%，輝達一檔就貢獻了標普近九成的漲幅；但通訊服務類股卻重摔1.75%，是表現最差的類股。對一般投資人來說，『窄且不穩』不只是晶片股跟其他股票的分裂，連AI故事內部都能同一天一邊噴、一邊摔。",
+      "sources": []
+    }
+  ],
+  "catalysts": [
+    "今天（12/4）：美東上午8:30公布11月非農就業報告，市場預期新增約9萬人上下，是12月8-9日FOMC前最後一塊硬數據拼圖。",
+    "12/8-9：FOMC決策會議，期貨隱含12月政策利率已看向4.185%，幾乎完全反映再升一碼。",
+    "黃仁勳參議院聽證後續：國會對輝達與出口管制執行的究責程序是否延伸出具體行動，仍待觀察。"
+  ],
+  "thesis_delta": {
+    "changed": true,
+    "summary": "黃仁勳在參議院公開聽證當庭承認『確實相信裝有輝達晶片的電腦正在被走私』，是『窄且不穩』這條線裡治理與出口管制風險首次從閉門說法矛盾走到本人公開承認的確認等級。",
+    "horizon": "MT"
+  },
+  "lead_horizon": "MT",
+  "title_hook": "KOSPI重挫4.56%，因為老黃認了晶片走私"
+}
