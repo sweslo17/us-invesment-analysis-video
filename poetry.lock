@@ -770,14 +770,14 @@ test = ["pytest"]
 
 [[package]]
 name = "edge-tts"
-version = "7.2.8"
-description = "Microsoft Edge's TTS"
+version = "7.4.2"
+description = "Use Microsoft Edge's online text-to-speech service from Python or the command line"
 optional = false
-python-versions = ">=3.7"
+python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "edge_tts-7.2.8-py3-none-any.whl", hash = "sha256:361fe48ce7ef613adbe30f664e3765dd71029c6cb57427279eff8ad6df2eb211"},
-    {file = "edge_tts-7.2.8.tar.gz", hash = "sha256:fcf185a0d527a0d2d003f9d5841facc1d5e0e7b3b88d5df9c32990402c6b8cd0"},
+    {file = "edge_tts-7.4.2-py3-none-any.whl", hash = "sha256:af0a696013273e8637d44fa3fc7b261d6a3f00f1a28de6994e053a34037b2953"},
+    {file = "edge_tts-7.4.2.tar.gz", hash = "sha256:5fbb9f94f1bcde2964776cd62640e652a1f8b437e3d1b853e81af252e1136492"},
 ]
 
 [package.dependencies]
@@ -785,9 +785,6 @@ aiohttp = ">=3.8.0,<4.0.0"
 certifi = ">=2023.11.17"
 tabulate = ">=0.4.4,<1.0.0"
 typing-extensions = ">=4.1.0,<5.0.0"
-
-[package.extras]
-dev = ["black", "isort", "mypy", "pylint", "types-tabulate"]
 
 [[package]]
 name = "exchange-calendars"
@@ -3131,4 +3128,4 @@ repair = ["scipy (>=1.6.3)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "b86f392caf803299d38db77668febb8db22e12727f558b899ec24ff3ceed962b"
+content-hash = "65de4cc51afe732aa892ff0892e5d975f6962d1a0661829e114a8e898c78cf84"

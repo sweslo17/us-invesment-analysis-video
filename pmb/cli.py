@@ -312,7 +312,8 @@ def cmd_assemble(args: argparse.Namespace) -> int:
         rate, pitch = settings.tts_rate, settings.tts_pitch
         voices = voice_map(settings)
         synth_fn = lambda text, path, planned, voice: edge_synthesize(  # noqa: E731
-            text, path, voice=voices[voice], rate=rate, pitch=pitch
+            text, path, voice=voices[voice], rate=rate, pitch=pitch,
+            fallback_voice=voices["narrator"],
         )
 
     out_path = settings.artifacts_dir / f"video_{target}.mp4"

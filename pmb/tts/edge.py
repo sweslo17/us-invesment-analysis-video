@@ -17,25 +17,6 @@ from pmb.data.retry import call_with_retry
 
 DEFAULT_VOICE = "zh-TW-HsiaoChenNeural"
 
-# 2026-10 起 Microsoft 對舊 host(speech.platform.bing.com)的 v1 Sec-MS-GEC token 一律回 403
-# (美國自 10/12)。Edge 155 改走 api.msedgeservices.com,該 host 仍收 v1 token,但金鑰參數名改為
-# Ocp-Apim-Subscription-Key。edge-tts 7.2.8 未修(見 rany2/edge-tts#490、#491、#492)。
-MSEDGE_WSS_BASE = "wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1"
-
-
-def ensure_working_endpoint() -> None:
-    """edge-tts 仍用 v1 token 時,把合成 WebSocket 改指新 host(冪等)。
-
-    上游改用 v2 token 後舊 host 又能用,此時不動上游設定——墊片隨升級自動失效。
-    """
-    import edge_tts.communicate as comm
-    from edge_tts.constants import TRUSTED_CLIENT_TOKEN
-
-    if not comm.SEC_MS_GEC_VERSION.startswith("1-") or comm.WSS_URL.startswith(MSEDGE_WSS_BASE):
-        return
-    comm.WSS_URL = f"{MSEDGE_WSS_BASE}?Ocp-Apim-Subscription-Key={TRUSTED_CLIENT_TOKEN}"
-    logger.info("edge-tts 仍用 v1 token,合成改走 {}", MSEDGE_WSS_BASE)
-
 
 class WordBoundary(BaseModel):
     text: str
@@ -54,7 +35,6 @@ async def _edge_async(
 ) -> SynthResult:
     import edge_tts
 
-    ensure_working_endpoint()
     communicate = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
     words: list[WordBoundary] = []
     with open(out_path, "wb") as fh:
@@ -82,15 +62,35 @@ def edge_synthesize(
     pitch: str = "+0Hz",
     retries: int = 3,
     retry_delay: float = 2.0,
+    fallback_voice: str | None = None,
 ) -> SynthResult:
     """以 edge-tts 合成單段語音(含逐字時間戳)。
 
     ``rate`` 控制語速(短影片用快語速);``pitch`` 微調音高(如 "+5Hz" 可降低單調感,
     幅度別超過 ±15Hz)。
+
+    ``fallback_voice``:``voice`` 在服務端合成不出音訊(``NoAudioReceived``,edge-tts 內部已
+    重試過)時改用的聲線。微軟會無預警讓個別聲線失效(2026-12 起 zh-TW-YunJheNeural 對多數
+    中文句子一律斷線),單一聲線不該拖垮整支片。連線/限流錯誤(如 429)換聲線也沒用,不走退路。
     """
+    from edge_tts.exceptions import NoAudioReceived
+
     out_path = Path(out_path)
+
+    def attempt() -> SynthResult:
+        try:
+            return asyncio.run(_edge_async(text, out_path, voice, rate, pitch))
+        except NoAudioReceived as exc:
+            if not fallback_voice or fallback_voice == voice:
+                raise
+            logger.warning(
+                "聲線 {} 合成不出 {}({}),改用備援聲線 {}",
+                voice, out_path.name, type(exc).__name__, fallback_voice,
+            )
+            return asyncio.run(_edge_async(text, out_path, fallback_voice, rate, pitch))
+
     return call_with_retry(
-        lambda: asyncio.run(_edge_async(text, out_path, voice, rate, pitch)),
+        attempt,
         retries=retries,
         delay=retry_delay,
         what=f"edge-tts {out_path.name}",
