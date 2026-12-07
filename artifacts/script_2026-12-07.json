@@ -1,0 +1,117 @@
+{
+  "segments": [
+    {
+      "kind": "card",
+      "vo": "11月非農倒退了，Fed完全沒在聽。",
+      "headline": "非農躺平\nFed頭鐵",
+      "tag": "照升日"
+    },
+    {
+      "kind": "dialogue",
+      "title": "非農 vs Fed",
+      "lines": [
+        {
+          "speaker": "非農",
+          "voice": "a",
+          "text": "我負成長，躺平了"
+        },
+        {
+          "speaker": "Fed",
+          "voice": "b",
+          "text": "關我什麼事，照升"
+        },
+        {
+          "speaker": "非農",
+          "voice": "a",
+          "text": "失業率還降到4%"
+        },
+        {
+          "speaker": "Fed",
+          "voice": "b",
+          "text": "通膨沒退，不聽"
+        }
+      ],
+      "vo": "11月非農罕見負成長，原本預期增9萬人；失業率卻意外降到4.0%，但Fed只看通膨，升息沒被打亂。"
+    },
+    {
+      "kind": "split",
+      "vo": "黃仁勳說出口合規是提特在管；提特自己在國會卻說他不是那個人……一間公司連誰在管合規都兜不攏，像消防隊沒人知道鑰匙在誰手上，議員當場開嗆：沒人真的在管。",
+      "title": "兩套說法",
+      "top": {
+        "label": "黃仁勳說",
+        "text": "提特在管事",
+        "tone": "neutral"
+      },
+      "bottom": {
+        "label": "提特說",
+        "text": "我沒在管",
+        "tone": "bad"
+      }
+    },
+    {
+      "kind": "chart",
+      "vo": "上週五OpenAI營收不如預期，拖累美股科技股重摔；今天亞股補跌，台灣加權暴摔5.03%最慘，南韓、日經相對抗跌。",
+      "chart_id": "c1",
+      "title": "台股補跌最慘",
+      "stat": "-5.03%",
+      "stat_label": "台灣加權"
+    },
+    {
+      "kind": "chart",
+      "vo": "上週五標普摔1.48%、那斯達克重摔2.39%，創今年最慘一天；今天盤前翻紅，標普期貨漲0.20%、道瓊期貨漲0.50%，VIX小漲到21.96。",
+      "chart_id": "c2",
+      "title": "美股盤前止穩",
+      "stat": "+0.20%",
+      "stat_label": "標普期貨"
+    },
+    {
+      "kind": "chart",
+      "vo": "本週三四FOMC決策，期貨隱含12月政策利率來到4.165%，幾乎篤定再升一碼；週二博通、Adobe盤後交卷，同時檢驗升息與AI資本支出。",
+      "chart_id": "c3",
+      "title": "這週定生死",
+      "stat": "4.165%",
+      "stat_label": "12月隱含利率"
+    },
+    {
+      "kind": "card",
+      "vo": "數字嚇死人的時候，升息表照樣翻頁。",
+      "headline": "數字嚇死人的時候\n升息表照樣翻頁",
+      "tag": "彼得·林區 不知道有沒有說過"
+    }
+  ],
+  "charts": [
+    {
+      "id": "c1",
+      "module": "global_equity_overnight",
+      "params": {}
+    },
+    {
+      "id": "c2",
+      "module": "overnight_vs_close",
+      "params": {}
+    },
+    {
+      "id": "c3",
+      "module": "catalyst_timeline",
+      "params": {
+        "events": [
+          {
+            "date": "12/8-9",
+            "label": "FOMC利率決策",
+            "highlight": true
+          },
+          {
+            "date": "12/9",
+            "label": "博通、Adobe財報",
+            "highlight": false
+          }
+        ]
+      }
+    }
+  ],
+  "coverage_gaps": [],
+  "gags": [
+    "開場『非農躺平、Fed頭鐵』的對句梗，呼應就業數據轉弱但升息照常的反差",
+    "黃仁勳vs提特各說各話，配消防隊鑰匙比喻吐槽治理羅生門"
+  ]
+}

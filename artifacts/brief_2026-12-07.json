@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-07",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7297.07,
+      "overnight_pct": -1.48,
+      "drivers": [
+        "標普500上一交易日（12/4，週五）重挫1.48%收7297.07點，是本週最慘的一天，導火線是《華爾街日報》前一晚報導OpenAI年化營收停滯在約500億美元、比第四季內部目標低近兩成，點燃AI資本支出可持續性的疑慮。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24186.78,
+      "overnight_pct": -2.39,
+      "drivers": [
+        "那斯達克重摔2.39%收24186.78點，四大指數跌最深；科技類股報酬-3.76%同步領跌，CoreWeave、ARM、超微等AI概念股當天個股重摔一成上下，但輝達本身逆勢上漲，同一個AI賣壓裡又是一次分裂。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50760.79,
+      "overnight_pct": -0.78,
+      "drivers": [
+        "道瓊僅跌0.78%收50760.79點，非AI權重類股撐住跌幅，相對抗跌。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2772.91,
+      "overnight_pct": -0.22,
+      "drivers": [
+        "羅素兩千僅跌0.22%收2772.91點，中小型股受這波AI題材賣壓衝擊最輕。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約27.8%，波動目標槓桿約0.54倍，3倍槓桿的年化波動耗損約34.8%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約38.5%，四大指數裡最高，合理槓桿被壓到最低、約0.39倍，3倍槓桿的年化波動耗損逼近66.6%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約20.6%，合理槓桿約0.73倍，3倍槓桿的年化波動耗損約19.1%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約25.3%，合理槓桿約0.59倍，3倍槓桿的年化波動耗損約28.7%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "mixed"
+  },
+  "items": [
+    {
+      "headline": "非農罕見負成長，Fed完全沒被動搖",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "上週五公布的11月非農就業報告意外減少6,000人，遠低於市場預期增加約9萬人，是7月以來首見的負成長，失業率卻同時降到4.0%；Fed理事庫克隨後表態她更在意通膨而非這份疲弱的就業數據，CME FedWatch的升息機率仍逼近97%。對一般投資人來說，這份數據照理該是降息/暫停升息的理由，但Fed的態度顯示，本週三四的FOMC幾乎篤定還是會升息，景氣轉弱不等於利率會跟著轉鬆。",
+      "sources": [
+        {
+          "url": "https://pro.thestreet.com/market-commentary/november-payrolls-fall-unexpectedly-but-unemployment-drops-to-4-0",
+          "ts": null
+        },
+        {
+          "url": "https://www.americanbanker.com/news/despite-weak-jobs-report-fed-remains-on-track-for-rate-hike",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "輝達法務長推翻黃仁勳：沒人真的在管合規",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "輝達法務長提特週三（12/3）赴眾議院閉門作證，說法與執行長黃仁勳前一天的證詞直接對撞——黃仁勳說出口合規由提特負責，提特自己卻說他不是那個負責人；眾議院外交委員會主席形容提特的證詞和黃仁勳一樣『對中國間諜活動驚人地無知』，另一位議員直言輝達『根本沒有真正負責的人』。對一般投資人來說，這是『窄且不穩』這條線裡治理風險最新一級的確認——不只是晶片流向中國的事實問題，而是連『公司內部到底誰在管』都兜不攏，國會本月要把出口管制立法塞進國防授權法案的壓力也因此加大。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say",
+          "ts": null
+        },
+        {
+          "url": "https://thenextweb.com/news/tim-teter-testimony-contradicts-jensen-huang-nvidia-compliance",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI營收不如預期，炸崩一整條AI概念股",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "《華爾街日報》報導OpenAI截至11月底的年化營收停在約500億美元，與9月底幾乎打平，比公司內部第四季目標低近兩成，上週五CoreWeave重挫11%、ARM跌9%、超微跌8%；但同一天輝達本身逆勢上漲近3.9%，對指數貢獻還是正的。對一般投資人來說，這再次示範『窄且不穩』——同一個AI資本支出故事，週邊供應鏈（CoreWeave、ARM）可以被嚇到重摔，核心龍頭（輝達）卻能一個人全身而退，說明這個題材的風險從來不是平均分攤的。",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "亞股補跌，台灣加權重挫逾5%",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "隔夜亞股消化上週五美股的AI賣壓，台灣加權重挫逾5%領跌，是這波補跌裡最慘的市場，南韓、日本相對抗跌；但美股本土期貨今天盤前反而翻紅、VIX僅溫和上升，又是一次『亞股先倒、美股本土鎮定』的地域分裂。對一般投資人來說，這代表賣壓的傳導有時間差，台股投資人這幾天承受的波動，比美股本土看起來的還要劇烈。",
+      "sources": []
+    },
+    {
+      "headline": "FOMC這週拍板，升息幾乎是定局",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "本週二三（12/8-9）召開的FOMC會議，期貨隱含的12月政策利率已來到4.165%（較現在3.88%再升約28.5個基點），市場幾乎把再升一碼視為定局；週三晚間博通、Adobe接力公布財報，是升息路徑與AI資本支出雙重的檢驗點。對一般投資人來說，即使本週稍有波動，真正決定接下來方向的還是週三下午的FOMC決策本身。",
+      "sources": [
+        {
+          "url": "https://www.money365.market/articles/fed-december-2026-meeting-preview",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "今天（12/7）：亞股開盤全面消化上週五美股科技股重摔，台灣加權重挫逾5%領跌，觀察美股本土期貨能否延續止穩。",
+    "12/8-9：FOMC決策會議，期貨隱含12月政策利率來到4.165%，市場近乎篤定再升一碼。",
+    "12/8：Lululemon財報；12/9：博通、Adobe盤後公布財報。",
+    "Nvidia治理：提特與黃仁勳對出口合規究責說法互相矛盾，國會是否進一步追責或要求立法仍待觀察。"
+  ],
+  "thesis_delta": {
+    "changed": true,
+    "summary": "Nvidia法務長提特在國會作證時推翻執行長黃仁勳的說法，直指沒有人真正負責出口合規，把『窄且不穩』的治理風險再往上推一級；同一時間11月非農就業報告罕見負成長，但Fed對升息路徑完全沒有被動搖，『higher-for-longer』持續confirmed。",
+    "horizon": "MT"
+  },
+  "lead_horizon": "MT",
+  "title_hook": "11月非農減6,000人，FOMC週三還升息？"
+}
