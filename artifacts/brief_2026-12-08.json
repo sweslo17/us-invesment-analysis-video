@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-08",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7252.85,
+      "overnight_pct": 0.42,
+      "drivers": [
+        "標普500昨天（週一）收紅，漲0.42%至7252.85點，從上週五OpenAI營收疑慮引發的重摔中回血，但距離補完全部跌幅還有距離。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24001.84,
+      "overnight_pct": 0.73,
+      "drivers": [
+        "那斯達克昨天漲0.73%收24001.84點，科技股領漲帶動指數回彈，呼應AI權值股從上週五的重摔中率先止穩。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50530.97,
+      "overnight_pct": 0.21,
+      "drivers": [
+        "道瓊僅小漲0.21%收50530.97點，非科技權重類股漲勢相對溫和，是四大指數裡最平淡的一個。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2725.26,
+      "overnight_pct": -1.69,
+      "drivers": [
+        "羅素兩千逆勢重挫1.69%收2725.26點，是四大指數唯一收黑的一個，顯示升息預期升溫時，受傷最深的是對利率最敏感的中小型股。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約26.6%，波動目標槓桿約0.56倍，3倍槓桿的年化波動耗損約31.8%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約37.3%，四大指數裡最高，合理槓桿被壓到最低、約0.40倍，3倍槓桿的年化波動耗損逼近62.5%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約19.0%，合理槓桿約0.79倍，3倍槓桿的年化波動耗損約16.2%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約25.8%，合理槓桿約0.58倍，3倍槓桿的年化波動耗損約30.1%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "mixed"
+  },
+  "items": [
+    {
+      "headline": "FOMC拍板在即，市場幾乎把升一碼當定局",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "聯準會本週二三（12/8-9）召開12月決策會議，決策排定明天美東下午兩點公布，期貨市場把再升一碼、政策利率看向4.165%幾乎當成定局；更特別的是，11月CPI反而排在決策隔天（12/10）才公布，Fed這次等於要先投票、才看得到最新的通膨成績單。對一般投資人來說，明天的決策本身與會後記者會的措辭，會比任何單一數據都更直接決定接下來幾週的方向。",
+      "sources": [
+        {
+          "url": "https://fedratecalc.com/fomc-meeting-schedule/december-2026/"
+        },
+        {
+          "url": "https://www.cmelitegroup.com/knowledge-hub/fed-rate-cut-odds/"
+        }
+      ]
+    },
+    {
+      "headline": "小型股扛不住升息，羅素兩千逆勢倒跌",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "標普500、那斯達克、道瓊昨天全數收紅，從上週五OpenAI營收疑慮引發的重摔中回血，羅素兩千卻逆勢重挫1.69%，是四大指數唯一收黑的一個。對一般投資人來說，這代表升息預期升溫時，受傷最深的往往不是權值股撐出來的大盤指數，而是對利率最敏感的中小型公司。",
+      "sources": []
+    },
+    {
+      "headline": "南韓記憶體雙雄領漲，亞股補漲上週傷口",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "隔夜亞股全面翻紅，南韓KOSPI大漲2.34%領跑，日經、恆生、上海同步走高，台灣加權則小跌0.14%，是上週五美股AI股重摔外溢後的技術性回血，南韓三星電子、SK海力士這幾天靠外資大買記憶體股領漲。對一般投資人來說，這波反彈是情緒修復，不代表AI供應鏈的基本面疑慮已經解除。",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/economy/20261204/seoul-shares-start-sharply-higher-on-chip-gains"
+        }
+      ]
+    },
+    {
+      "headline": "輝達治理風暴沒完，國會要把出口管制寫進法案",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "輝達執行長黃仁勳上週四（12/3）在參議院銀行委員會公開聽證，承認「確實相信裝有輝達晶片的電腦正在被走私」，兩黨議員都砲轟公司過去的出口管制太鬆散，國會目前正推動把更嚴格的出口管制寫進國防授權法案。對一般投資人來說，這條線還沒落幕，後續若真的立法通過更嚴格規範，可能進一步影響輝達對中國的營收能見度。",
+      "sources": [
+        {
+          "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee"
+        },
+        {
+          "url": "https://www.cfodive.com/news/senators-say-huang-prioritized-nvidia-profit-over-national-security/876363/"
+        }
+      ]
+    },
+    {
+      "headline": "CoreWeave等AI資料中心公司債利率仍卡在高檔",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 2,
+      "confidence": "developing",
+      "audience_value": "AI資料中心公司CoreWeave的公司債殖利率近期一度衝上15%以上、五年期信用違約交換隱含的違約機率一度超過六成，私募信貸圈持續示警風險，這條線還沒真正緩解。對一般投資人來說，即使不持有AI股票，透過理財商品間接曝險AI資本支出熱潮的信用風險依然存在。",
+      "sources": []
+    }
+  ],
+  "catalysts": [
+    "12/9 美東下午2點：FOMC利率決策，期貨市場幾乎篤定升一碼，政策利率看向4.165%，會後2:30主席記者會。",
+    "12/9 盤後：博通（AVGO）、Adobe（ADBE）公布財報，檢驗AI資本支出與訂單指引。",
+    "12/10 美東上午8:30：11月CPI公布，排在FOMC決策隔天，是會後第一塊硬數據拼圖。",
+    "今天（12/8）盤後：Lululemon公布2026財年第三季財報。"
+  ],
+  "thesis_delta": {
+    "changed": false
+  },
+  "lead_horizon": "ST",
+  "title_hook": "FOMC投票前，羅素兩千還在流血"
+}
