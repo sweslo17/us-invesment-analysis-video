@@ -1,0 +1,107 @@
+{
+  "segments": [
+    {
+      "kind": "card",
+      "vo": "Fed今天準備升息，晶片股訂單卻排到2028年。",
+      "headline": "Fed要升息\n晶片不收手",
+      "tag": "大考日"
+    },
+    {
+      "kind": "chart",
+      "vo": "殖利率曲線已經寫好答案：三個月期殖利率4.37%，比現在政策利率3.88%高出49個基點，等於市場已經把今天升一碼算進去了。真正懸念不是升不升，是會後記者會怎麼定調明年步調。",
+      "chart_id": "c1",
+      "title": "升息，市場早賭了",
+      "stat": "4.37%",
+      "stat_label": "3個月期殖利率"
+    },
+    {
+      "kind": "chart",
+      "vo": "今晚兩點FOMC公布決策，市場幾乎押定升一碼到4.00%到4.25%；收盤後博通、Adobe接力交卷，博通財測押注AI晶片衝上217億美元；11月CPI排在明天，決策要先投票才看得到最新物價。",
+      "chart_id": "c2",
+      "title": "今晚兩顆雷",
+      "stat": "4.25%",
+      "stat_label": "升息後政策利率"
+    },
+    {
+      "kind": "dialogue",
+      "vo": "隔夜亞股全面翻黑、歐股卻逆勢走高，兩條線各走各的，但今晚兩點，利率先說了算。",
+      "title": "升息前的對話",
+      "lines": [
+        {
+          "speaker": "Fed",
+          "voice": "a",
+          "text": "利率今天要往上調。"
+        },
+        {
+          "speaker": "晶片股",
+          "voice": "b",
+          "text": "我們訂單排到2028年。"
+        },
+        {
+          "speaker": "Fed",
+          "voice": "a",
+          "text": "升息不等AI建好。"
+        },
+        {
+          "speaker": "晶片股",
+          "voice": "b",
+          "text": "那我們也不等Fed。"
+        }
+      ]
+    },
+    {
+      "kind": "chart",
+      "vo": "標普昨天漲0.48%，但十大權值股分裂：微軟貢獻指數正0.07個百分點最多，輝達卻逆勢收黑0.11%，是少數翻黑的巨頭。指數漲的時候，連龍頭自己都打架，這就是窄且不穩最新一集。",
+      "chart_id": "c3",
+      "title": "大盤漲，老黃沒跟上",
+      "stat": "-0.11%",
+      "stat_label": "輝達逆勢收黑"
+    },
+    {
+      "kind": "card",
+      "vo": "主人往前走，狗沒有一直乖乖跟著走。",
+      "headline": "主人往前走\n狗沒跟著走",
+      "tag": "科斯托蘭尼 不知道有沒有說過"
+    }
+  ],
+  "charts": [
+    {
+      "id": "c1",
+      "module": "fed_path",
+      "params": {}
+    },
+    {
+      "id": "c2",
+      "module": "catalyst_timeline",
+      "params": {
+        "events": [
+          {
+            "date": "12/9",
+            "label": "FOMC決策，押升到4.25%",
+            "highlight": true
+          },
+          {
+            "date": "12/9",
+            "label": "博通、Adobe盤後財報",
+            "highlight": false
+          },
+          {
+            "date": "12/10",
+            "label": "11月CPI，決策後才公布",
+            "highlight": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "c3",
+      "module": "concentration",
+      "params": {}
+    }
+  ],
+  "coverage_gaps": [],
+  "gags": [
+    "開場『Fed要升息／晶片不收手』的對句梗，呼應升息與AI資本支出兩條線各走各的張力",
+    "Fed vs 晶片股對話體，把升息當天的利率與AI訂單對立具體化"
+  ]
+}

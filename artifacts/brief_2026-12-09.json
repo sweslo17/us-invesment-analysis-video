@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-09",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7257.08,
+      "overnight_pct": 0.48,
+      "drivers": [
+        "標普500昨天（週二）收紅，漲0.48%至7257.08點，科技與通訊服務類股領漲，但漲勢主要靠少數權值股撐出來。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24026.11,
+      "overnight_pct": 0.84,
+      "drivers": [
+        "那斯達克漲0.84%收24026.11點，是四大指數裡漲最多的一個，科技類股昨天報酬+1.48%領漲。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50738.8,
+      "overnight_pct": 0.62,
+      "drivers": [
+        "道瓊漲0.62%收50738.80點，金融與能源類股小幅貢獻，走勢介於標普與那斯達克之間。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2716.49,
+      "overnight_pct": -0.34,
+      "drivers": [
+        "羅素兩千逆勢小跌0.34%收2716.49點，是四大指數唯一收黑的一個，升息前夕中小型股再度落後。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約26.6%，波動目標槓桿約0.56倍，3倍槓桿的年化波動耗損約31.8%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約37.3%，四大指數裡最高，合理槓桿被壓到最低、約0.40倍，3倍槓桿的年化波動耗損逼近62.6%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約19.1%，合理槓桿約0.78倍，3倍槓桿的年化波動耗損約16.5%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約23.0%，合理槓桿約0.65倍，3倍槓桿的年化波動耗損約23.8%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "narrow"
+  },
+  "items": [
+    {
+      "headline": "FOMC今天拍板，市場幾乎賭定升到4.25%",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "聯準會今天美東下午兩點公布十二月決策，多份報導顯示市場幾乎把再升一碼、政策利率站上4.00%到4.25%當成定局，這會是主席華許上任以來鷹派立場的延續。真正的懸念不是升不升，是2:30記者會怎麼定調明年的步調。對一般投資人來說，今天下午的措辭，會比任何單一數據都更直接決定接下來幾週的方向。",
+      "sources": [
+        {
+          "url": "https://journalarta.com/en/2026/12/07/fed-set-to-raise-rates-december-9-next-move-unclear/",
+          "ts": null
+        },
+        {
+          "url": "https://www.cmelitegroup.com/knowledge-hub/fed-rate-cut-odds/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "大盤翻紅靠微軟，輝達自己收黑",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "標普500昨天收紅0.48%，但十大權值股裡只有微軟一家貢獻指數正0.07個百分點最多，輝達本身卻逆勢收黑0.11%；昨天各類股裡只有約三分之一真正翻紅。對一般投資人來說，指數漲的時候，底下的廣度可能比你想的更窄。",
+      "sources": []
+    },
+    {
+      "headline": "亞股集體翻黑，歐股卻逆勢走高",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "隔夜南韓KOSPI跌0.75%、日經跌1.07%、台灣加權跌1.00%，記憶體與晶片供應鏈同步承壓，市場提前為今晚博通財報卡位；歐股（德國DAX、英國FTSE）卻逆勢走高。美股本土期貨偏向觀望，四大期貨漲幅都在0.2%以內。對一般投資人來說，今天的風險情緒明顯分裂，晶片供應鏈先繃緊神經，大盤指數本身卻按兵不動。",
+      "sources": []
+    },
+    {
+      "headline": "VIX升息前夕再彈升，離平靜還有距離",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 2,
+      "confidence": "confirmed",
+      "audience_value": "VIX昨天跳升3.34%來到22.56，是近兩週以來的高檔區間，反映市場在今天FOMC決策前重新墊高避險需求。對一般投資人來說，波動率墊高時，任何決策後的意外都會被放大，這也是今天下午的措辭比數字本身更重要的原因。",
+      "sources": []
+    },
+    {
+      "headline": "國會想把晶片出口管制塞進國防法案",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "多名跨黨派眾議院委員會主席正推動把至少四項晶片出口管制法案併入年度國防授權法案（NDAA），其中「遠端存取安全法案」鎖定限制海外資料中心的遠端晶片存取，商務部也已把新加坡轉口商Megaspeed等七家東南亞公司列入出口管制黑名單（11/23生效）。對一般投資人來說，這條線如果真的立法通過，可能進一步限制輝達等公司對中國與轉口市場的營收能見度。",
+      "sources": [
+        {
+          "url": "https://www.guru3d.com/story/us-congress-pushes-tighter-aichip-export-controls-after-nvidia-customer-megaspeed-case/",
+          "ts": null
+        },
+        {
+          "url": "https://casrai.org/news/nvidia-overhauls-chip-export-control-compliance-fleet-intelligence-congress-2026",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "博通今晚交卷，Google砍單疑慮還沒解",
+      "horizon": "MT",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "博通今天盤後公布第四季財報，財測押注AI晶片營收衝上217億美元、佔營收比重拉高到62%，管理層更喊出2027財年AI營收上看1150億美元的長線目標；但上月有分析師報導Google可能砍了部分2027年訂單，一度拖累股價單日重摔逾一成。對一般投資人來說，今晚的重點不只是這一季賺多少，而是訂單背後的客戶結構夠不夠穩。",
+      "sources": [
+        {
+          "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "12/9 美東下午2點：FOMC利率決策，市場幾乎篤定再升一碼到4.00%–4.25%，2:30主席華許記者會定調明年步調。",
+    "12/9 盤後：博通（AVGO）公布第四季財報，市場關注AI晶片營收能否撐住62%佔比，以及Google傳出砍單的疑慮。",
+    "12/9 盤後：Adobe（ADBE）公布財報。",
+    "12/10 美東上午8:30：11月CPI公布，排在FOMC決策隔天，Fed這次是先投票、再看分數。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "FOMC兩點見分曉，升息已經沒懸念"
+}
