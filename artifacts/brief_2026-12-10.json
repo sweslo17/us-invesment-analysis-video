@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-10",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7258.07,
+      "overnight_pct": 0.02,
+      "drivers": [
+        "標普500昨天（FOMC決策日）幾乎打平，微幅漲0.02%收7258.07點，升息如預期落地，指數本身沒有太大意外。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24063.38,
+      "overnight_pct": 0.18,
+      "drivers": [
+        "那斯達克漲0.18%收24063.38點，科技類股小幅領漲，但漲勢同樣溫和。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50735.17,
+      "overnight_pct": 0.0,
+      "drivers": [
+        "道瓊幾乎打平，收50735.17點，微跌0.002%。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2734.86,
+      "overnight_pct": 0.67,
+      "drivers": [
+        "羅素兩千逆勢大漲0.67%，是四大指數裡表現最好的一個——升息前最怕利率衝擊的中小型股，這次反而領漲。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約26.6%，波動目標槓桿約0.56倍，3倍槓桿的年化波動耗損約31.8%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約37.3%，四大指數裡最高，合理槓桿被壓到最低、約0.40倍，3倍槓桿的年化波動耗損逼近62.5%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約19.1%，合理槓桿約0.78倍，3倍槓桿的年化波動耗損約16.5%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約23.2%，合理槓桿約0.65倍，3倍槓桿的年化波動耗損約24.1%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "stable",
+    "stock_bond_corr": "negative",
+    "breadth": "mixed"
+  },
+  "items": [
+    {
+      "headline": "FOMC照劇本升一碼，到4%～4.25%",
+      "horizon": "LT",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "聯準會昨天美東下午正式升息一碼，政策利率來到4%到4.25%，是2025年10月以來最高，這次12位官員投票全數通過（上次還有分裂）。主席華許在記者會上說通膨「仍然太高」，金融環境自9月以來已經收緊，並暗示明年可能還要再升；他也證實川普沒有在決策前寄信給他，但CNBC爆料川普親信另外寄信給其他理事施壓降息。對一般投資人來說，這次升息本身沒有懸念，真正的風險是明年升息步調可能比市場想的更久、更硬。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+          "ts": null
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "輝達補交作業，自爆內控重大缺失",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "輝達延遲一週後，昨天終於補交第三季10-Q，文件裡自曝「內控出現重大缺失」，起因是董事會對執行長黃仁勳私人關係的調查，管理層被指未能妥善揭露利益衝突、也沒有確實處理員工申訴專線的投訴。文件並證實SEC、司法部、商務部都在調查公司與新加坡轉口商Megaspeed相關事項，公司自己說「現階段無法估計可能的損失金額」。輝達當天股價收黑1.17%。對一般投資人來說，這是今年以來「晶片是否流向中國」這條治理風暴，第一次由公司自己在正式文件裡承認內控出了問題，不再只是聽證會上的各說各話。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+          "ts": null
+        },
+        {
+          "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "博通財報炸裂，AI營收占比衝上63%",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "博通昨天盤後公布財報，單季營收354億美元、年增97%，AI晶片營收223億美元、年增245%，雙雙超出市場預期；下一季財測指引386億美元同樣優於預期，管理層更把2027財年AI營收展望從先前的1150億美元上修到1250億美元，董事會並核准200億美元新一輪庫藏股。股價在財報公布前的正式交易時段收跌2.66%，市場一度為財報結果緊張，但盤後隨財報優於預期而回升。對一般投資人來說，這是AI資本支出「訂單是真的」這條線，目前為止最具體的一次確認，跟同一天輝達自曝治理問題形成鮮明對比。",
+      "sources": [
+        {
+          "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "輝達相挺的Nscale，暫停450億台幣資料中心工程",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "英國AI基建商Nscale昨天證實，暫停在西維吉尼亞州、供應Anthropic算力的45億美元「Monarch」資料中心工程，官方說法是融資卡關、不是工程問題——跟輝達談的信貸額度延後敲定，原訂的IPO也被推遲，公司同時放慢招聘、延後付款給供應商，原訂收購AI新創Anyscale的16.5億美元案子也喊卡，預計2027年第一季才能把融資敲定、恢復施工。對一般投資人來說，這是CoreWeave公司債壓力線之外，AI資料中心「訂單很旺、但蓋廠的錢沒那麼好借」這個矛盾，又一次具體落地在一家大型業者身上。",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+          "ts": null
+        },
+        {
+          "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "亞股鬆口氣行情中途熄火",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "隔夜亞股一度因為FOMC落地、輝達終於補交文件、博通財測報喜而齊漲，南韓KOSPI盤中一度大漲逾3%、台股漲逾2%，但漲勢沒有撐到收盤——晶片出口管制風險與Nscale融資卡關的消息陸續浮出，漲幅明顯收斂，那斯達克100期貨甚至一度由漲轉跌。今天盤前美股期貨整體溫和：標普期貨漲0.11%、那斯達克期貨漲0.21%、道瓊期貨小跌0.13%。對一般投資人來說，今天的風險情緒是「鬆一口氣，但沒有真的放心」。",
+      "sources": []
+    },
+    {
+      "headline": "VIX升息後反而冷靜，殖利率同步回落",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 2,
+      "confidence": "confirmed",
+      "audience_value": "VIX沒有延續前幾天墊高的緊張，從22.56的近期高點回落到20.71，今天又小漲1.93%來到21.11；10年期公債殖利率也從5.004%降到4.937%，跌1.34%。對一般投資人來說，這次升息是「市場已經賭定的劇本」，真正意外沒發生，波動率跟利率都在消化後回到相對平靜的區間。",
+      "sources": []
+    }
+  ],
+  "catalysts": [
+    "12/10 美東上午8:30：11月CPI公布，是FOMC升息後第一塊硬數據拼圖，市場預期年增持平或小降、核心月增約0.3%。",
+    "Nscale（輝達支持的AI基建商）因45億美元融資卡關，暫停供應Anthropic算力的西維吉尼亞Monarch資料中心工程，預計2027年第一季恢復，是AI資料中心信用壓力線最新進展。",
+    "輝達延遲補交的第三季10-Q已於12/9正式申報，揭露內控重大缺失，SEC、司法部、商務部皆在調查與Megaspeed相關事項，後續罰則與處置是下一個觀察點。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "輝達自認內控出包，SEC三路盯上"
+}
