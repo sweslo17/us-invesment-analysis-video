@@ -1,0 +1,127 @@
+{
+  "segments": [
+    {
+      "kind": "card",
+      "vo": "上週那場AI恐慌，到今天都還沒退燒。",
+      "headline": "期貨回血\nAI還在燒",
+      "tag": "驚魂未定日"
+    },
+    {
+      "kind": "chart",
+      "vo": "標普期貨漲0.71%、道瓊漲0.70%、羅素兩千漲0.78%全面翻紅，但那斯達克期貨卻跌0.18%，AI科技股這次沒跟上。",
+      "chart_id": "c1",
+      "title": "大盤回血，獨缺那指",
+      "stat": "+0.71%",
+      "stat_label": "標普期貨領漲"
+    },
+    {
+      "kind": "split",
+      "vo": "標普期貨漲0.71%，道瓊、羅素兩千同步翻紅。但VIX還卡在23.45，比上週五還要再墊高一截。",
+      "title": "同一天，兩張臉",
+      "top": {
+        "label": "大盤期貨",
+        "text": "全面回血",
+        "stat": "+0.71%",
+        "tone": "good"
+      },
+      "bottom": {
+        "label": "VIX",
+        "text": "還沒退燒",
+        "stat": "23.45",
+        "tone": "bad"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "title": "誰先撐不住",
+      "lines": [
+        {
+          "speaker": "Fed點陣圖",
+          "voice": "a",
+          "text": "十八人裡，十七個說要再升。"
+        },
+        {
+          "speaker": "AI公司債",
+          "voice": "b",
+          "text": "我先倒，沒等到那天。"
+        },
+        {
+          "speaker": "Fed點陣圖",
+          "voice": "a",
+          "text": "八個還想再升第三碼。"
+        }
+      ],
+      "vo": "點陣圖是官員對明年利率的匿名預測，十八人裡十七人都說還要再升，八人想升兩碼以上。同一週，AI資料中心公司的債券被外媒形容衝上「問題債」等級。"
+    },
+    {
+      "kind": "card",
+      "vo": "官員各自寫下利率預測，畫成一張點陣圖。",
+      "headline": "點陣圖",
+      "tag": "名詞小教室"
+    },
+    {
+      "kind": "chart",
+      "vo": "上週五標普漲0.29%，但十大權值股全部收黑，合計倒扣指數0.14個百分點，真正撐盤的是中小型股。",
+      "chart_id": "c2",
+      "title": "指數上漲，龍頭卻跌",
+      "stat": "-0.14pp",
+      "stat_label": "十大權值股扯後腿"
+    },
+    {
+      "kind": "chart",
+      "vo": "這週三場重頭戲：明天PPI數據，通膨下一塊拼圖；12/16美光財報，AI記憶體見真章；今天，白宮還要開庭審Fed理事庫克去留。",
+      "chart_id": "c3",
+      "title": "本週三場硬仗",
+      "stat": "12/16",
+      "stat_label": "美光財報登場"
+    },
+    {
+      "kind": "card",
+      "vo": "賺大錢的從來不是買賣，是撐得住的那個等待。",
+      "headline": "賺錢的從不是買賣\n是撐得住的等待",
+      "tag": "查理・蒙格 不知道有沒有說過"
+    }
+  ],
+  "charts": [
+    {
+      "id": "c1",
+      "module": "index_overnight_grid",
+      "params": {}
+    },
+    {
+      "id": "c2",
+      "module": "concentration",
+      "params": {
+        "top_n": 10
+      }
+    },
+    {
+      "id": "c3",
+      "module": "catalyst_timeline",
+      "params": {
+        "events": [
+          {
+            "date": "今天",
+            "label": "白宮聽證，Fed理事庫克去留",
+            "highlight": true
+          },
+          {
+            "date": "12/15",
+            "label": "11月PPI公布",
+            "highlight": false
+          },
+          {
+            "date": "12/16",
+            "label": "美光財報，AI記憶體見真章",
+            "highlight": true
+          }
+        ]
+      }
+    }
+  ],
+  "coverage_gaps": [],
+  "gags": [
+    "開場『期貨回血、AI還在燒』的對句梗，呼應上週AI恐慌到今天都還沒退燒的反差",
+    "Fed點陣圖vs AI公司債的對話體，把鷹派升息與AI債市壓力的時間差具體化"
+  ]
+}

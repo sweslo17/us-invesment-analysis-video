@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-14",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7066.17,
+      "overnight_pct": 0.29,
+      "drivers": [
+        "標普500上週五（12/11）收7066.17點，漲0.29%，從週四那場單日重挫2.9%的賣壓中止穩反彈，但本週仍跌3.16%，是今年第二差的一週。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 23587.96,
+      "overnight_pct": 1.06,
+      "drivers": [
+        "那斯達克收23587.96點，漲1.06%，領漲四大指數，但拆開成分股會發現真正撐盤的不是輝達、蘋果這些AI權值股——它們上週五其實全數收黑。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 48993.88,
+      "overnight_pct": -0.29,
+      "drivers": [
+        "道瓊收48993.88點，小跌0.29%，本週累計跌3.48%，是今年以來最差的一週之一。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2646.16,
+      "overnight_pct": -0.27,
+      "drivers": [
+        "羅素兩千收2646.16點，小跌0.27%，週四那場恐慌對利率敏感的中小型股傷害同樣不輕。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約27.8%，波動目標槓桿約0.54倍，3倍槓桿的年化波動耗損約34.8%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約38.4%，四大指數裡最高，合理槓桿被壓到最低、約0.39倍，3倍槓桿的年化波動耗損逼近66.2%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約21.8%，合理槓桿約0.69倍，3倍槓桿的年化波動耗損約21.3%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約24.4%，合理槓桿約0.61倍，3倍槓桿的年化波動耗損約26.9%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "falling",
+    "stock_bond_corr": "negative",
+    "breadth": "narrow"
+  },
+  "items": [
+    {
+      "headline": "AI融資疑慮點燃上週四恐慌性賣壓，標普單日摔2.9%",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "上週四（12/10）美股交出近期最難看的一天：標普500重挫2.9%、那斯達克摔3%、道瓊重挫逾1400點，11大類股全數下跌逾1.5%。導火線是AI資料中心融資疑慮再度升溫（CoreWeave公司債持續承壓、Nscale又一個資料中心案場生變）疊加比預期更鷹的Fed利率指引，輝達單日市值蒸發約1740億美元、Ciena重摔11.6%，只有博通逆勢上漲3%（上修2027財年AI晶片營收展望）。對一般投資人來說，這是『AI股集中度越高、賣壓越集中』的又一次具體示範——真正支撐AI敘事的訂單能見度沒有變，但誰來借錢蓋資料中心、用什麼利率借，已經變成市場最在意的風險點。",
+      "sources": [
+        {
+          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026.amp",
+          "ts": null
+        },
+        {
+          "url": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "Fed點陣圖比市場想的更鷹：17位官員押明年至少再升一碼",
+      "horizon": "LT",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "上週三FOMC決議升息一碼到4%–4.25%的同時公布的點陣圖細節，這幾天被市場重新消化：18位官員裡17位預期2027年至少還要再升一碼，其中8位甚至押注要升兩碼以上，年底政策利率中位數預測從9月的4.1%一口氣上修到4.6%。主席華許本人沒有提交自己的點陣圖。對一般投資人來說，這代表『升息已經結束』這件事暫時不用期待——Fed自己畫出來的路徑圖，比市場原本想的還要硬。",
+      "sources": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/",
+          "ts": null
+        },
+        {
+          "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation.amp",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "指數靠中小型股撐盤回血，AI十大權值股全部收黑",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "上週五標普500反彈0.29%，但拆開十大權值股的貢獻會發現：蘋果、輝達、微軟、亞馬遜、Alphabet（兩類股票）、博通、Meta、特斯拉、禮來全數收黑，十檔合計倒扣指數約0.14個百分點；真正把指數拉上去的是後面那些中小型、非AI類股。同一天，能源類股重摔4.8%（油價跌到八月以來最低）、公用事業跌2.5%，科技與通訊服務相對抗跌但也沒有真的『噴出』。對一般投資人來說，這是『窄且不穩』這條主線的最新一集：連反彈都不是AI龍頭自己撐起來的。",
+      "sources": [
+        {
+          "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "白宮今天開庭，審議Fed理事庫克去留",
+      "horizon": "ST",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "川普今年稍早成立的三人委員會，原訂的聽證因庫克方拒絕出席而延後，今天（12/14）在白宮重新召開；委員會的任務是向川普提出『是否有正當理由』解職庫克的建議，但最高法院今年稍早已裁定她在訴訟期間可以留任。對一般投資人來說，這件事本身不會立刻改變利率，但只要白宮持續對Fed人事施壓，就是『Fed獨立性』這條政治風險線還沒落幕的訊號。",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/fed-cook-to-skip-white-house-hearing/",
+          "ts": null
+        },
+        {
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-proceeds-with-efforts-to-fire-federal-reserve-governor-lisa-cook",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "AI資料中心融資壓力再添案例，Nscale英國案場也生變",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "developing",
+      "audience_value": "外媒報導微軟已退出AI基建商Nscale原訂在英國埃塞克斯郡的資料中心合作案，Nscale原本計畫中、約350億美元估值的掛牌案也傳出延後——這家輝達支持的公司，短短數週內已有西維吉尼亞（供應Anthropic算力）、英國兩個案場先後卡關。對一般投資人來說，『AI訂單很旺、但蓋資料中心的錢沒那麼好借』這個矛盾，又添了一個具體案例，是上週四那場賣壓背後的結構性原因之一。",
+      "sources": [
+        {
+          "url": "https://www.bisnow.com/news/national/data-center-capital-markets/coreweave-s-debt-troubles-fuel-fears-of-a-neocloud-reckoning",
+          "ts": null
+        },
+        {
+          "url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "11月CPI降溫：月減0.1%，年增維持3.7%",
+      "horizon": "LT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "上週三（12/10）公布的11月CPI月減0.1%（主因油價下跌），年增維持3.7%、符合市場預期。對一般投資人來說，這是這幾個月少見的降溫讀數，但單一個月的回落，還不足以動搖Fed官員剛剛畫出的2027年持續升息路徑——一次喘息，不代表方向反轉。",
+      "sources": [
+        {
+          "url": "https://www.morningstar.com/economy/november-cpi-report-shows-inflation-37-annual-rate",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "12/14（今天）：白宮委員會重新召開聽證，審議是否有正當理由解職Fed理事庫克，結果尚未揭曉。",
+    "12/15（週二）：11月PPI生產者物價指數公布，是CPI之後下一塊通膨拼圖。",
+    "12/16（週三）盤後：美光（Micron）公布本會計年度第一季財報，市場關注AI記憶體（HBM）訂單能見度與財測指引。",
+    "12/17（週四）：11月營建許可、新屋開工、Philly Fed製造業指數、每週初領失業金等數據一次到齊。",
+    "12/18（週五）：領先指標、密西根大學消費者信心終值，加上本季最後一次三重到期（triple witching）。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "MT",
+  "title_hook": "大盤期貨回血，AI還在燒"
+}
