@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-15",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 6984.58,
+      "overnight_pct": -1.14,
+      "drivers": [
+        "標普500昨天（12/14，週一）收6984.58點，重摔1.14%，結束上週五靠中小型股撐出的止穩反彈，四大指數全面收黑。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 23308.75,
+      "overnight_pct": -1.17,
+      "drivers": [
+        "那斯達克收23308.75點，跌1.17%，科技與通訊服務類股領跌，AI資料中心融資疑慮（CoreWeave、Nscale）持續發酵。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 48499.55,
+      "overnight_pct": -1.01,
+      "drivers": [
+        "道瓊收48499.55點，跌1.01%，本週才剛開始就吃了一記重摔，顯示上週的賣壓情緒沒有真正消化完。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2620.58,
+      "overnight_pct": -0.98,
+      "drivers": [
+        "羅素兩千收2620.58點，跌0.98%，對利率敏感的中小型股同步走弱。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約28.0%，波動目標槓桿約0.54倍，3倍槓桿的年化波動耗損約35.2%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約38.4%，四大指數裡最高，合理槓桿被壓到最低、約0.39倍，3倍槓桿的年化波動耗損逼近66.4%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約21.8%，合理槓桿約0.69倍，3倍槓桿的年化波動耗損約21.5%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約24.6%，合理槓桿約0.61倍，3倍槓桿的年化波動耗損約27.2%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "falling",
+    "stock_bond_corr": "negative",
+    "breadth": "narrow"
+  },
+  "items": [
+    {
+      "headline": "全球股市昨天同步重摔，AI資料中心融資疑慮未解",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "昨天（12/14）美股四大指數全面收黑：標普500跌1.14%、那斯達克跌1.17%、道瓊跌1.01%、羅素兩千跌0.98%，接在上週四重挫2.9%、週五止穩反彈之後，又一次全面走低。隔夜全球同步：南韓KOSPI重挫2.17%、台灣加權跌2.31%、日經跌0.82%，歐股同步走弱，顯示這不只是美股自己的事，而是全球風險情緒同步降溫。對一般投資人來說，上週『AI融資疑慮疊加鷹派點陣圖』帶來的壓力，這週一開盤就還沒真正解除。",
+      "sources": [
+        {
+          "url": "https://cryptobriefing.com/coreweave-falls-nscale-pauses-anthropic-build/",
+          "ts": null
+        },
+        {
+          "url": "https://journalarta.com/en/2026/12/10/coreweave-slips-as-nscales-45-billion-project-delay-puts-ai-funding-in-focus/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "白宮委員會開庭審議庫克去留，司法部證實無刑事調查",
+      "horizon": "LT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "川普成立的三人小組昨天（12/14）在白宮召開閉門聽證，審議是否有正當理由解職Fed理事庫克；庫克本人拒絕出席，她的律師稱這是『預先設好結論的程序』。召集人哈塞特在給庫克律師的信中透露，司法部目前並沒有針對她的刑事調查在進行。委員會沒有解職權，只能向川普提出建議，最終建議尚未公布，也沒有明訂期限。對一般投資人來說，這不會立刻改變利率，但白宮持續向Fed人事施壓，代表『Fed獨立性』這條政治風險線還沒落幕。",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "AI資料中心融資疑慮持續，CoreWeave信用壓力稍有緩解",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "developing",
+      "audience_value": "上週因Nscale資料中心案場接連卡關（先前的西維吉尼亞案場之外，英國埃塞克斯郡案場也傳出生變）而重挫的CoreWeave、Nebius等AI資料中心股，這幾天信用壓力略有緩解——CoreWeave的五年期違約保險成本，據報從約8.8個百分點的高點回落到約4.5個百分點，但公司仍是投機級評等，利息支出已逼近單季營收的二成。對一般投資人來說，『AI訂單很旺、但蓋資料中心的錢沒那麼好借』這個矛盾還沒有真正解決，只是沒有繼續惡化。",
+      "sources": [
+        {
+          "url": "https://cryptobriefing.com/coreweave-debt-stress-private-credit-ai/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "荷姆茲海峽油輪攻擊本週再添新案例，地緣風險未解",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "過去一週荷姆茲海峽周邊再度傳出多起油輪遇襲，包括一艘LNG船與一艘超大型油輪相繼被不明拋射物擊中起火，伊朗革命衛隊同步重申警告，任何無視海峽航行規定的船隻都可能面臨風險。對一般投資人來說，這條地緣風險線還沒有真正降溫，只是這陣子市場注意力被AI融資疑慮與Fed人事案分走了一些版面。",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "今天11月PPI公布，是CPI之後下一塊通膨拼圖",
+      "horizon": "ST",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "美東上午8:30，11月生產者物價指數（PPI）將公布，接在上週公布的11月CPI（月減0.1%、年增持平3.7%）之後，是Fed觀察通膨的下一塊硬數據。對一般投資人來說，PPI衡量的是生產端成本，通常比消費端物價更早反映壓力變化：若同步降溫，可能稍微緩解市場對Fed維持鷹派路徑的疑慮；若轉熱，則會進一步坐實這一輪『higher-for-longer』格局。",
+      "sources": [
+        {
+          "url": "https://thriveinmarkets.com/de/calendar/indicator/ppi/",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "今天：11月PPI生產者物價指數，美東上午8:30公布，是CPI之後下一塊通膨拼圖。",
+    "今天：白宮委員會12/14已召開庫克去留聽證，據報目前無司法部刑事調查在進行，但最終建議尚未公布。",
+    "12/17（週四）：美光（Micron）公布本會計年度第一季財報，市場關注AI記憶體（HBM）訂單能見度。",
+    "本週稍後：營建許可、新屋開工、Philly Fed製造業指數、初領失業金等數據陸續公布。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "VIX卡在24，今天PPI要給答案"
+}
