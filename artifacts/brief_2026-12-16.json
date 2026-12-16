@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-16",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 6893.46,
+      "overnight_pct": -1.3,
+      "drivers": [
+        "標普500昨天收6893.46點，重摔1.30%，主因是11月核心PPI月增0.4%大幅超出預期，市場重新評估1月升息機率。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 23106.43,
+      "overnight_pct": -0.86,
+      "drivers": [
+        "那斯達克收23106.43點，跌0.86%，相對抗跌；輝達重挫3.6%寫下今年新低，但甲骨文靠AI合作消息大漲近一成撐盤。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 47713.51,
+      "overnight_pct": -1.62,
+      "drivers": [
+        "道瓊收47713.51點，重挫1.62%，四大指數中跌最深，對利率敏感的傳產與金融股領跌。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2585.55,
+      "overnight_pct": -1.36,
+      "drivers": [
+        "羅素兩千收2585.55點，跌1.36%，中小型股同步受升息機率升溫壓力拖累。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約28.0%，波動目標槓桿約0.54倍，3倍槓桿的年化波動耗損約35.2%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約38.4%，四大指數裡最高，合理槓桿被壓到最低、約0.39倍，3倍槓桿的年化波動耗損逼近66.4%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約21.8%，合理槓桿約0.69倍，3倍槓桿的年化波動耗損約21.5%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約24.6%，合理槓桿約0.61倍，3倍槓桿的年化波動耗損約27.2%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "falling",
+    "stock_bond_corr": "negative",
+    "breadth": "narrow"
+  },
+  "items": [
+    {
+      "headline": "11月核心PPI轉熱，1月升息機率衝上76%",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "昨天公布的11月核心PPI月增0.4%，遠高於市場預期的0.2%，是這波升息故事裡最新一塊硬數據。期貨市場把明年1月升息機率一口氣推上76%上下，10年期公債殖利率雖然小幅回落到4.84%，但這比較像消化後的喘息，不是鷹派疑慮解除。對一般投資人來說，貸款與房貸利率維持高檔的時間，可能比想像中更久。",
+      "sources": [
+        {
+          "url": "https://www.nasdaq.com/articles/ppi-comes-in-hotter-than-expected"
+        },
+        {
+          "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
+        }
+      ]
+    },
+    {
+      "headline": "輝達摔到今年新低，甲骨文逆勢大漲一成",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "昨天輝達重挫3.6%，寫下今年新低，晶片出口管制與國會對輝達供應鏈的調查壓力仍未解除；同一天甲骨文卻靠一筆新的AI合作消息大漲近一成。『AI窄且不穩』這條線這次換成輝達領跌、甲骨文領漲的新分裂，顯示AI這個故事裡個股之間的差距還在拉大，不是整條供應鏈一起漲或一起跌。",
+      "sources": [
+        {
+          "url": "https://stockmarketwatch.com/digest/2026-12-15"
+        }
+      ]
+    },
+    {
+      "headline": "亞股分裂：台韓記憶體股逆勢噴出，日股港股走弱",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "隔夜台灣加權大漲2.0%、南韓KOSPI漲1.02%，記憶體概念股罕見逆勢走高，市場解讀是搶在明天美光財報前的提前卡位；但日經跌0.3%、香港恆生跌0.77%，歐股也同步走弱。這代表美股本土晶片股還在消化PPI與輝達新低的同時，亞洲記憶體供應鏈自己先慶祝了起來。",
+      "sources": []
+    },
+    {
+      "headline": "今天零售銷售、PMI初值接力公布，本週還有美光與三大央行",
+      "horizon": "ST",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "今天美東上午，11月零售銷售與12月S&P Global PMI初值接力公布，是觀察消費與景氣動能的即時指標；明天美光公布財報（AI記憶體訂單能見度是觀察重點），英國央行與歐洲央行同步開會；週五換日本央行登場。這一週幾乎每天都有重量級數據或決策，波動可能持續偏高。",
+      "sources": [
+        {
+          "url": "https://stockmarketwatch.com/digest/2026-12-15"
+        }
+      ]
+    },
+    {
+      "headline": "VIX從高點回落到24.6，但鷹派利率壓力未解",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 2,
+      "confidence": "confirmed",
+      "audience_value": "VIX今天回落到24.6，比起昨天的25.4有所降溫，但仍處於這個月以來偏高的區間。在核心PPI轉熱、升息機率走高的背景下，這比較像短暫喘息，不是風暴真正過去。",
+      "sources": []
+    }
+  ],
+  "catalysts": [
+    "今天：11月零售銷售、12月S&P Global PMI初值，美東上午接力公布。",
+    "明天（12/17）：美光（Micron）公布財報，市場關注AI記憶體（HBM）訂單能見度；英國央行、歐洲央行利率決策。",
+    "12/18（週五）：日本央行（BoJ）利率決策。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "美光財報前夕，輝達先摔到今年新低"
+}
