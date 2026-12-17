@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-17",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 6974.08,
+      "overnight_pct": 1.17,
+      "drivers": [
+        "標普500昨天收6974.08點，大漲1.17%，由晶片股領軍的廣泛反彈撐起，結束前一天道瓊今年首度翻黑的弱勢。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 23448.5,
+      "overnight_pct": 1.47,
+      "drivers": [
+        "那斯達克收23448.50點，大漲1.47%，四大指數中漲最多；AMD狂飆9.30%、美光飆7.87%、輝達漲3.41%，晶片股是這次反彈的主力。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 47916.42,
+      "overnight_pct": 0.41,
+      "drivers": [
+        "道瓊收47916.42點，漲0.41%，四大指數中漲最少，傳產與金融股跟漲力道不如科技股。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2606.77,
+      "overnight_pct": 0.84,
+      "drivers": [
+        "羅素兩千收2606.77點，漲0.84%，中小型股同步受惠於這次廣泛的風險偏好回升。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約28.0%，波動目標槓桿約0.54倍，3倍槓桿的年化波動耗損約35.3%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克已實現波動率約38.1%，四大指數裡最高，合理槓桿被壓到最低、約0.39倍，3倍槓桿的年化波動耗損逼近65.3%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約21.6%，合理槓桿約0.69倍，3倍槓桿的年化波動耗損約21.1%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約24.2%，合理槓桿約0.62倍，3倍槓桿的年化波動耗損約26.3%。"
+    }
+  ],
+  "regime": {
+    "vol": "elevated",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "narrow"
+  },
+  "items": [
+    {
+      "headline": "晶片股領軍，標普大漲1.17%結束兩天弱勢",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "昨天美股由AMD（+9.30%）、美光（+7.87%）、輝達（+3.41%）領軍大漲，那斯達克漲1.47%最多，結束了前一天道瓊今年首度翻黑的弱勢。對一般投資人來說，這波反彈很集中在少數晶片股身上，不是全面性風險偏好回升，單一族群的情緒波動可能比指數報酬看起來的還要劇烈。",
+      "sources": [
+        {
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026",
+          "ts": null
+        },
+        {
+          "url": "https://swingfolio.com/daily/us/2026-12-16/afternoon",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "亞股搶先卡位，台股隔夜大漲3.78%領漲",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "隔夜台灣加權大漲3.78%、日經漲2.93%、南韓KOSPI漲2.54%，三個記憶體權重最重的市場同步噴出，明顯是在為今天美光財報提前卡位；但恆生逆勢跌0.38%、上海跌0.14%，顯示這波樂觀集中在晶片供應鏈，還沒擴大成全面性的風險偏好回升。",
+      "sources": []
+    },
+    {
+      "headline": "美光今天盤後交卷，市場在等615億美元財測能否達標",
+      "horizon": "ST",
+      "vs_thesis": "new",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "美光（Micron）今天美東盤後公布2027財年第一季財報，公司9月底給的指引是營收615億美元上下15億、每股盈餘38.15美元上下1美元，市場共識營收618.3億美元、略高於指引中值；管理層先前表示HBM已幾乎全數鎖定、產能超過七成已被長約綁定。這是今天美股唯一的重量級個股事件，對一般投資人來說，結果會直接決定隔夜亞股記憶體供應鏈這波提前卡位的樂觀能不能延續，而不是單純的個股漲跌。",
+      "sources": [
+        {
+          "url": "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-guidance/",
+          "ts": null
+        },
+        {
+          "url": "https://coolpowerindex.com/markets/micron-earnings/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "殖利率不領情，10年期彈回4.895%",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "儘管昨天股市大漲、VIX今天也回落6.82%到22.13，10年期公債殖利率今天卻不跟著風險偏好走，反而彈升1.16%來到4.895%，比上週稍早FOMC升息後一度降溫的水準又墊高一截。對一般投資人來說，這代表房貸、車貸等借貸成本維持高檔的時間，不會因為股市一兩天的反彈就縮短。",
+      "sources": []
+    },
+    {
+      "headline": "輝達晶片追蹤系統這週起強制上線，國安疑慮未解",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "繼執行長黃仁勳12月初在國會聽證承認晶片確實流向中國後，輝達這週起要求所有非美國的Neocloud業者強制採用「Fleet Intelligence」晶片追蹤系統，用來驗證逾10萬片GPU的身分與所在位置，供美國商務部查核；但黃仁勳自己也承認系統「無法保證完全杜絕走私」。這代表輝達的治理風暴還在延燒，公司拿出具體技術工具回應，但國會與監管的疑慮並未因此解除，『AI窄且不穩』這條主線的治理風險子線沒有反轉。",
+      "sources": [
+        {
+          "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-nvidia-chip-tracking-tech-china-smuggling-concerns/cN5JANKR9sp",
+          "ts": null
+        },
+        {
+          "url": "https://hothardware.com/news/nvidia-mandates-overseas-gpu-tracking-before-ensen-faces-congress",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "今天：英國央行（BoE）、歐洲央行（ECB）利率決策。",
+    "今天盤後：美光（Micron）公布2027財年第一季財報，市場關注615億美元左右的營收指引與HBM訂單能見度。",
+    "明天（12/18，週五）：日本央行（BoJ）利率決策。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "美光615億財測，今晚對獎"
+}
