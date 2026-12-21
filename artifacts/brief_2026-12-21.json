@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-21",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7301.33,
+      "overnight_pct": 1.43,
+      "drivers": [
+        "標普500上週五（12/18）收7301.33點，大漲1.43%，收在歷史高點附近；三個交易日累計大漲約5.9%，是2025年4月以來最強的三日表現。同一天美光財報點名出口管制與中國消費轉弱侵蝕記憶體需求，晶片股盤中震盪，但整體指數仍由廣泛類股撐住漲勢。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24888.18,
+      "overnight_pct": 1.9,
+      "drivers": [
+        "那斯達克綜合指數上週五收24888.18點，大漲1.9%，三天累計飆漲約7.7%；科技股整體撐盤，但美光股價因財測展望保守與出口管制疑慮重挫逾5%，顯示晶片股內部仍在分裂。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 49574.63,
+      "overnight_pct": 1.21,
+      "drivers": [
+        "道瓊工業指數上週五收49574.63點，漲1.21%，反彈力道比科技股溫和，傳產與循環類股跟漲幅度不如晶片股猛。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2687.17,
+      "overnight_pct": 0.71,
+      "drivers": [
+        "羅素兩千上週五收2687.17點，漲0.71%，是四大指數裡漲幅最小的一個；10年期公債殖利率同一天逼近4.98%，對利率敏感的中小型股漲勢持續落後大型股。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約30.0%，波動目標槓桿約0.50倍，3倍槓桿的年化波動耗損約40.6%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克綜合指數已實現波動率約40.6%，四大指數裡最高，合理槓桿被壓到最低、約0.37倍，3倍槓桿的年化波動耗損逼近74.0%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約22.2%，合理槓桿約0.68倍，3倍槓桿的年化波動耗損約22.1%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約24.6%，合理槓桿約0.61倍，3倍槓桿的年化波動耗損約27.1%。"
+    }
+  ],
+  "regime": {
+    "vol": "normal",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "narrow"
+  },
+  "items": [
+    {
+      "headline": "Anthropic今天擠進Nasdaq100，CoreWeave半年就出局",
+      "horizon": "ST",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "那斯達克100指數今天盤前正式生效年度重組：Anthropic（代號ANT，11月才掛牌）用「快速納入」規則擠進去，摩根大通估計這會帶來逾120億美元的被動資金買盤；同時CoreWeave在今年6月才加入，僅182天就被剔除，股價較高點已重挫逾六成。標普500同一天也換血，能源股Cheniere Energy遞補進場。對一般投資人來說，這代表「AI贏家與輸家」的分裂已經具體到指數成分這個層級——被動資金會自動買進新寵兒、賣出掉隊者，不是市場情緒一天的事。",
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21",
+          "ts": null
+        },
+        {
+          "url": "https://stockanalysis.com/news/nasdaq-100-reconstitution-2026-coreweave-out/",
+          "ts": null
+        },
+        {
+          "url": "https://press.spglobal.com/2026-12-04-cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-join-s-p-midcap-400-and-s-p-smallcap-600",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "美光財報亮眼卻遭出口管制與中國需求雙重夾擊，股價重挫",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "美光上週四盤後財報營收創新高、產能「全部被訂光」，但執行長親口承認出口管制、中國消費走弱與資料中心新規三項因素疊加，預期會衝擊2027、2028年的需求、幅度落在整體產業市場規模的個位數百分比；股價上週五應聲重挫約5%到7.5%，摩根士丹利、摩根大通同步調降目標價（但仍維持加碼評等），公司則加碼360億美元庫藏股因應。對一般投資人來說，這再次示範AI供應鏈「訂單亮眼」與「股價穩賺」是兩回事，市場在意的是管理層自己怎麼描述風險，而不只是頭條數字好不好看。",
+      "sources": [
+        {
+          "url": "https://www.thestandard.com.hk/finance/article/351723/Micron-flags-pressure-on-chip-demand-from-export-controls-China-weakness",
+          "ts": null
+        },
+        {
+          "url": "https://www.devdiscourse.com/article/international/4022952-micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "三天大反彈創去年來最強，殖利率卻完全不埋單",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "標普500、那斯達克上週五收出三個交易日來最強反彈（那斯達克累計飆漲約7.7%），是2025年4月以來最佳三日表現。但10年期公債殖利率今天來到4.979%，直逼5%整數大關；市場現在押注明年1月27日FOMC再升息一碼的機率落在六到八成之間，核心PCE物價指數本週三（12/23）公布，預期年增3.4%、創2023年底以來新高。對一般投資人來說，股市大漲不代表借貸成本會變便宜，房貸、車貸利率偏高的狀態，短期內還看不到真正鬆動的訊號。",
+      "sources": [
+        {
+          "url": "https://www.xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026",
+          "ts": null
+        },
+        {
+          "url": "https://news.kalshi.com/p/fed-interest-rate-odds-january-hike-chances-surge-to-70-after-december-increase",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "荷姆茲海峽油輪攻擊創開戰以來單日最多，以色列新總理暫不急著重啟對伊軍事行動",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "伊朗革命衛隊上週宣布對荷姆茲海峽進入「新階段管控」，單日針對多達八艘油輪發動攻擊，是這場衝突開打以來最密集的一次，布蘭特原油應聲彈升站上90美元附近。但同一時間，以色列新總理艾森科特（取代納坦雅胡、12/10信任投票過關）公開表態目前沒有迫切必要重啟對伊朗的軍事行動，跟前任立場明顯不同。對一般投資人來說，地緣風險並未解除、油價仍有上行壓力，但主導這場衝突多年的以色列強硬路線出現鬆動跡象，是值得後續觀察的新變數。",
+      "sources": [
+        {
+          "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+          "ts": null
+        },
+        {
+          "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister.amp",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "今天：那斯達克100指數年度重組生效，Anthropic納入、CoreWeave移出；標普500同步換血，Cheniere Energy遞補Alexandria Real Estate。",
+    "本週三（12/23）美東上午8:30:11月PCE物價指數與第三季GDP終值三次估計同步公布，是FOMC（12/9升息一碼至4%-4.25%）後市場消化明年1月是否再升息的下一塊拼圖；本週因耶誕節提前收盤（週四）、週五休市。",
+    "持續關注：Anthropic傳聞中向輝達借錢買晶片的170億美元融資案，條款與規模仍待拍板；荷姆茲海峽油輪攻擊能否降溫，以及以色列新政府對伊朗政策的後續表態。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "Anthropic今天入列，CoreWeave半年出局"
+}
