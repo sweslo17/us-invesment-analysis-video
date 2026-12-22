@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-22",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7349.16,
+      "overnight_pct": 0.63,
+      "drivers": [
+        "標普500週一（12/21）收7349.16點，漲0.63%，連四天收紅；博通是當天標普成分股中貢獻指數最大的單一個股（+0.96%），帶動大型科技股撐盤。同一天眾議院以331比0通過晶片出口管制法案、送交川普簽署，這則消息真正炸到的是今天的亞股晶片供應鏈。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 25017.28,
+      "overnight_pct": 0.53,
+      "drivers": [
+        "那斯達克綜合指數週一收25017.28點，漲0.53%，漲幅不如前幾個交易日猛；博通、輝達帶頭貢獻正報酬，但今天盤前那斯達克期貨轉弱0.83%，是四大期貨中最深，反映晶片權重最重的指數對出口管制法案最敏感。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 49799.83,
+      "overnight_pct": 0.41,
+      "drivers": [
+        "道瓊工業指數週一收49799.83點，漲0.41%，漲幅在四大指數裡最溫和，傳產類股跟漲力道不如科技股；道瓊期貨今天盤前幾乎打平，對晶片法案幾乎無感。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2695.66,
+      "overnight_pct": 0.31,
+      "drivers": [
+        "羅素兩千週一收2695.66點，漲0.31%，是四大指數裡漲幅最小的一個；10年期公債殖利率今天彈回5.01%，對利率敏感的中小型股持續承壓。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約26.4%，波動目標槓桿約0.57倍，3倍槓桿的年化波動耗損約31.3%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克綜合指數已實現波動率約34.7%，四大指數裡最高，合理槓桿被壓到最低、約0.43倍，3倍槓桿的年化波動耗損逼近54.1%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約20.9%，相對最低，合理槓桿約0.72倍，3倍槓桿的年化波動耗損約19.6%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約22.1%，合理槓桿約0.68倍，3倍槓桿的年化波動耗損約22.0%。"
+    }
+  ],
+  "regime": {
+    "vol": "normal",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "mixed"
+  },
+  "items": [
+    {
+      "headline": "國會331比0通過晶片出口管制，送交川普簽署",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "參議院上週六以一致同意方式通過的晶片出口管制法案，眾議院週一（12/21）以331比0全數通過，正式送交川普簽署——這是新一屆民主黨國會1月3日接管前，舊國會最後一天的動作。法案把晶片分成『限制級』（涵蓋輝達Blackwell）與『管制級』（涵蓋H200）兩級，要求出口晶片加裝定位追蹤技術防止轉賣中國，並堵住用遠端租用繞過管制的漏洞，國會同時拿回否決特定出口許可的權力。法案直接源自今年稍早輝達執行長黃仁勳在國會聽證當庭承認晶片遭走私中國的那場風暴。白宮目前尚未證實川普是否會簽署，這個懸念本身就是接下來市場要看的重點。對一般投資人來說，晶片供應鏈的監管風險，第一次從『調查中』升級成『白紙黑字的法律』。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "ts": null
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "ts": null
+        },
+        {
+          "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "晶片法案直接打在亞股：南韓跌2.06%、台灣跌2.25%",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "法案消息一出，南韓KOSPI今天重挫2.06%，三星電子、SK海力士等記憶體股首當其衝；台灣加權指數同步跌2.25%，晶片權重最重的兩個市場同步補跌。相較之下，日經只跌0.64%，歐股反而逆勢上漲（德國DAX漲0.71%、英國富時漲0.35%），顯示這次賣壓是晶片供應鏈特定的，不是全面性風險趨避；VIX雖跳升4.4%來到17.76，仍在正常區間。美股本土期貨同樣分裂：那斯達克期貨跌0.83%最深，標普期貨只跌0.30%，顯示晶片權重最重的指數對這則消息最敏感。對一般投資人來說，監管消息通常要花一點時間才會完整反映在股價上，今天看到的可能只是第一波。",
+      "sources": [
+        {
+          "url": "https://www.koreajoongangdaily.com/business/ksopi-slides-over-2-as-concerns-over-ai-boom-sustainability-rise/13036010",
+          "ts": null
+        },
+        {
+          "url": "https://finimize.com/content/korean-chip-stocks-slide-as-us-tightens-export-controls",
+          "ts": null
+        },
+        {
+          "url": "https://www.tokenpost.com/news/investing/80223",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "殖利率又彈回5.01%，升息後的喘息沒撐住",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "10年期公債殖利率今天來到5.01%，再度觸及這個心理關卡——12月9日FOMC升息一碼、政策利率站上4%到4.25%之後，殖利率一度在月中回落到4.85%附近喘息，這幾天卻又被打回原形。本週三（12/23）美東上午8:30公布11月PCE物價指數與第三季GDP終值，加上耐久財訂單，市場預期核心PCE年增持平在3%出頭，是FOMC後市場檢驗這個路徑最直接的一塊硬數據；本週因耶誕節將提前收盤（週四）、週五休市，交投清淡下任何數據都可能被放大解讀。對一般投資人來說，升息『已經做完』不代表房貸、車貸的借錢成本會馬上變便宜，債市顯然還沒被說服。",
+      "sources": [
+        {
+          "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
+          "ts": null
+        },
+        {
+          "url": "https://stockhub.kr/en/insights/149ea09d-a9ad-4ae2-919e-1995f2a79c48",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "殖利率曲線全線站上政策利率，市場還在賭緊縮沒完",
+      "horizon": "LT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "把今天的殖利率曲線攤開看：3個月殖利率4.42%、2年期4.81%、10年期4.98%、30年期更到5.37%，每一個天期都高過目前3.88%的聯邦基金有效利率——這代表市場不是賭Fed『升完這次就沒事』，而是押注未來一段時間政策利率還會往上墊高，呼應這一年反覆驗證的『higher-for-longer』基準情境。晶片供應鏈的監管升級（見上）疊加殖利率結構性偏高，兩條主線今天同時往同一個方向走——借錢更貴、AI供應鏈監管更嚴——都不利於用槓桿追價的投資人。對一般投資人來說，這提醒我們：緊縮周期的影響不是這個月的事，是未來一兩年都要習慣的新常態。",
+      "sources": [
+        {
+          "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026",
+          "ts": null
+        },
+        {
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "今天：晶片出口管制新規（國會331比0通過）送交川普簽署，是否簽署尚未明朗；南韓、台灣晶片股今天應聲重挫，美股本土晶片股盤中實際反應待觀察。",
+    "本週三（12/23）美東上午8:30：11月PCE物價指數與第三季GDP終值三次估計同步公布，加上耐久財訂單，核心PCE市場預期年增持平在3%出頭，是FOMC（12/9升息至4%-4.25%）後的下一塊硬數據拼圖；本週因耶誕節提前收盤（週四）、週五休市。",
+    "持續關注：10年期公債殖利率能否守在5%下方或進一步突破；南韓、台灣晶片供應鏈能否止穩；川普最終是否簽署晶片出口管制法案。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "331票過關的晶片法案，南韓先挨一拳"
+}

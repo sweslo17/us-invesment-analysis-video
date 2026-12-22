@@ -1,0 +1,150 @@
+{
+  "segments": [
+    {
+      "kind": "card",
+      "vo": "國會331比0通過晶片法案，先倒下的卻是晶片股。",
+      "headline": "331比0\n晶片股先跌",
+      "tag": "法案過關日"
+    },
+    {
+      "kind": "chart",
+      "vo": "十年期殖利率今天彈回5.01%，像拉過頭的彈簧——上週才從升息後回落到4.85%附近，沒喘幾天又彈回原點，借錢成本短期鬆不了。",
+      "chart_id": "c1",
+      "title": "殖利率殺回關卡",
+      "stat": "5.01%",
+      "stat_label": "10年期殖利率"
+    },
+    {
+      "kind": "dialogue",
+      "title": "國會vs晶片股",
+      "lines": [
+        {
+          "speaker": "國會",
+          "voice": "a",
+          "text": "331比0，光榮過關。"
+        },
+        {
+          "speaker": "晶片股",
+          "voice": "b",
+          "text": "爽到你……傷到我。"
+        },
+        {
+          "speaker": "國會",
+          "voice": "a",
+          "text": "這是為了國安。"
+        },
+        {
+          "speaker": "晶片股",
+          "voice": "b",
+          "text": "國安我都懂，錢包會不會懂。"
+        }
+      ],
+      "vo": "法案要晶片出口裝追蹤、堵繞道中國漏洞，監管變嚴，市場先用腳投票。"
+    },
+    {
+      "kind": "chart",
+      "vo": "南韓KOSPI重挫2.06%，台灣跌2.25%，記憶體雙雄首當其衝——國會剛通過晶片出口管制法案。日經只跌0.64%，歐股DAX還漲0.71%，這次的傷是晶片特定的。",
+      "chart_id": "c2",
+      "title": "晶片股全球挨揍",
+      "stat": "-2.06%",
+      "stat_label": "南韓KOSPI"
+    },
+    {
+      "kind": "chart",
+      "vo": "標普期貨跌0.30%，那斯達克期貨跌深到0.83%，道瓊打平，羅素兩千跌0.27%。晶片法案餘波拖累盤前，VIX跳升4.4%到17.76。",
+      "chart_id": "c3",
+      "title": "那指期貨領跌",
+      "stat": "-0.83%",
+      "stat_label": "那斯達克期貨"
+    },
+    {
+      "kind": "split",
+      "vo": "Fed上個月才升息一碼，覺得任務告一段落。殖利率卻不這麼想——十年期今天又彈回5.01%，直接打臉『緊縮夠了』這個說法。",
+      "title": "Fed說vs殖利率",
+      "top": {
+        "label": "Fed說",
+        "text": "任務達成",
+        "tone": "neutral"
+      },
+      "bottom": {
+        "label": "殖利率說",
+        "text": "我還沒信",
+        "stat": "5.01%",
+        "tone": "bad"
+      }
+    },
+    {
+      "kind": "chart",
+      "vo": "耶誕週雖淺碟，拼圖還沒湊齊：12/23公布11月PCE與GDP終值，核心估年增3%出頭；週四提前收盤、週五休市。晶片法案送到川普桌上，簽不簽還沒答案。",
+      "chart_id": "c4",
+      "title": "耶誕前最後拼圖",
+      "stat": "12/23",
+      "stat_label": "PCE公布日"
+    },
+    {
+      "kind": "card",
+      "vo": "出事才立法，賺錢的時候沒人管。",
+      "headline": "出事才立法\n賺錢沒人管",
+      "tag": "蒙格 不知道有沒有說過"
+    }
+  ],
+  "charts": [
+    {
+      "id": "c1",
+      "module": "rates_trend",
+      "params": {}
+    },
+    {
+      "id": "c2",
+      "module": "global_equity_overnight",
+      "params": {}
+    },
+    {
+      "id": "c3",
+      "module": "index_overnight_grid",
+      "params": {}
+    },
+    {
+      "id": "c4",
+      "module": "catalyst_timeline",
+      "params": {
+        "title": "耶誕前最後一塊拼圖",
+        "events": [
+          {
+            "date": "12/23",
+            "label": "11月PCE與GDP終值",
+            "highlight": true
+          },
+          {
+            "date": "12/23",
+            "label": "耐久財訂單",
+            "highlight": false
+          },
+          {
+            "date": "12/24",
+            "label": "耶誕節提前收盤",
+            "highlight": false
+          },
+          {
+            "date": "12/25",
+            "label": "耶誕節休市",
+            "highlight": false
+          },
+          {
+            "date": "待定",
+            "label": "川普簽署晶片法案與否",
+            "highlight": true
+          }
+        ]
+      }
+    }
+  ],
+  "coverage_gaps": [
+    "想做一張『晶片出口管制法案條文圖解』（限制級vs管制級、追蹤技術要求），現有模組庫沒有對應的政策條文圖，暫用catalyst_timeline頂著。"
+  ],
+  "gags": [
+    "開場『331比0過關但晶片股先倒地』的反差，呼應法案全票通過卻立刻送交川普簽字的懸念",
+    "國會vs晶片股的對話體，用『爽到你……傷到我』的停頓做反差",
+    "Fed說任務達成/殖利率說我還沒信的好壞消息對照，呼應升息後殖利率又彈回5%"
+  ]
+}
