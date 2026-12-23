@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-23",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7318.07,
+      "overnight_pct": -0.41,
+      "drivers": [
+        "標普500上一交易日（12/22）收7318.07點，跌0.41%，晶片類股領跌：標普全球將輝達長期信評調降一級至AA-（原AA），點名內控重大缺陷與出口管制調查的下行風險；費城半導體指數（PHLX Semiconductor Index）收9662.63點，跌4.57%，連兩個交易日下跌。Cadence重挫13.86%，創2008年12月以來最慘單日；Synopsys跌10.68%、AMD跌5.80%、輝達本身跌4.60%。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24745.98,
+      "overnight_pct": -1.08,
+      "drivers": [
+        "那斯達克綜合指數收24745.98點，跌1.08%，是四大指數裡跌最深的——晶片權重最重的指數對信評調降與出口管制法案的衝擊最敏感，科技類股（XLK）是當天表現最差的類股。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 49781.23,
+      "overnight_pct": -0.04,
+      "drivers": [
+        "道瓊工業指數收49781.23點，幾乎打平（跌0.04%），能源股（雪佛龍、埃克森美孚）因油價跳升而上漲，部分抵銷了晶片類股拖累的衝擊。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2676.866,
+      "overnight_pct": -0.72,
+      "drivers": [
+        "羅素兩千收2676.87點，跌0.72%，中小型股同步承壓；同一天公布的12月消費者信心指數大幅遜於預期，為大盤添了一層總經疑慮。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約26.4%，波動目標槓桿約0.57倍，3倍槓桿的年化波動耗損約31.3%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克綜合指數已實現波動率約34.7%，四大指數裡最高，合理槓桿被壓到最低、約0.43倍，3倍槓桿的年化波動耗損逼近54.1%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約20.9%，相對最低，合理槓桿約0.72倍，3倍槓桿的年化波動耗損約19.6%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約22.1%，合理槓桿約0.68倍，3倍槓桿的年化波動耗損約22.0%。"
+    }
+  ],
+  "regime": {
+    "vol": "normal",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "narrow"
+  },
+  "items": [
+    {
+      "headline": "晶片出口管制法案送交白宮，川普面臨口袋否決倒數",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "參議院上週日（12/20）無異議通過、眾議院週一（12/21）以331比0全票通過的《出口管制現代化法案》已送交白宮，川普週二被問及是否簽署時未表態；由於本屆國會即將休會、第119屆國會任期在兩週內屆滿，若川普不在約10天內簽署，等同不經正式否決就讓法案自動作廢（口袋否決）。本週正是這段倒數的最後關鍵期——AI/半導體監管風險今年從治理調查、執行長去留走到如今，能否真正入法就卡在這幾天。對一般投資人來說，這是一個尚未被市場完全定價的二元結果。",
+      "sources": [
+        {
+          "url": "https://stocktitan.net/articles/stock-market-today-live-december-22-2026",
+          "ts": null
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "標普調降輝達信評至AA-，晶片股全面重挫拖累三大指數",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "標普全球評等昨天將輝達長期信評由AA調降一級至AA-，點名公司自揭的內控重大缺陷，並示警潛在出口管制違規與調查構成信用下行風險；消息疊加晶片出口管制法案的衝擊，半導體供應鏈全面重摔——費城半導體指數跌4.57%、連兩天收黑，Cadence、Synopsys、AMD等個股跌幅都在5%到14%之間。對一般投資人來說，這是AI/半導體『窄且不穩』這條主線自今年治理風暴以來，第一次正式燒到信用評等市場，一家公司的治理爭議正在具體轉化成整條供應鏈的系統性風險。",
+      "sources": [
+        {
+          "url": "https://stocktitan.net/articles/stock-market-today-live-december-22-2026",
+          "ts": null
+        },
+        {
+          "url": "https://stockanalysis.com/news/nvidia-sp-rating-creditwatch-negative/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "台灣重挫3.62%領跌亞股，晶片供應鏈反應慢半拍",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "台灣加權指數今天重挫3.62%，領跌隔夜亞股，台積電權重最重、消化昨晚晶片信評調降與出口法案衝擊的速度比美股本土慢了一拍；南韓KOSPI今天反而反彈1.09%，是在消化完昨天自家的重挫之後喘口氣。對一般投資人來說，這再次示範了監管或信用事件如何沿著供應鏈的時區與權重分布，一站一站地傳導過去，不是一天內就反應完。",
+      "sources": []
+    },
+    {
+      "headline": "荷姆茲海峽油輪連環遇襲，地緣風險溢價回溫",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "荷姆茲海峽這個月已多次傳出油輪遭不明拋射物擊中（英國海事貿易行動處近期陸續通報多起事件），美伊衝突的航運風險線沒有真正緩解；部分消息並提及波灣周邊再添新的攻擊事件，雖然細節尚待更多信源查證，但延續的攻擊頻率本身就讓油價的地緣風險溢價維持在高檔。對一般投資人來說，這條風險沒有解除，是今天PCE數據之外，另一個可能推升輸入性通膨的變數。",
+      "sources": [
+        {
+          "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict",
+          "ts": null
+        },
+        {
+          "url": "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "消費者信心重挫但殖利率不為所動，Fed鷹派路徑未被撼動",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "Conference Board公布的12月消費者信心指數大幅不如市場預期，是近期少見的硬資料下修；但10年期公債殖利率今天維持在5.01%附近，殖利率曲線全線站上現行3.88%的聯邦基金利率，顯示市場仍押注Fed在12月升息後政策利率還會繼續墊高，並沒有因為單一份偏弱的信心數據而鬆動。對一般投資人來說，這提醒我們：情緒數據轉弱不等於借錢成本馬上變便宜，higher-for-longer的格局仍是今天的基準情境。",
+      "sources": [
+        {
+          "url": "https://strategitz.substack.com/p/global-markets-close-122226-chip",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "今天（12/23）美東上午8:30：因耶誕假期提前一天公布的11月PCE物價指數、第三季GDP終值（三次估計）與耐久財訂單同步出爐，市場預期核心PCE年增約3.3%，是FOMC（12/9升息至4%–4.25%）後市場檢驗政策路徑的下一塊硬數據。",
+    "晶片出口管制法案已送交白宮，川普尚未承諾簽署；國會即將休會，若未在約10天內簽署，等同口袋否決讓法案自動作廢，這幾天是關鍵期限。",
+    "本週四（12/24）美股提前於美東下午1點收盤，週五（12/25）耶誕節休市。",
+    "持續關注：標普調降輝達信評後晶片股能否止穩、台灣與南韓晶片供應鏈反應、荷姆茲海峽油輪遇襲頻率與油價走勢。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "口袋否決倒數，法案今天闖關"
+}

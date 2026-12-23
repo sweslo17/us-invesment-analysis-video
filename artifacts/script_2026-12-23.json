@@ -1,0 +1,140 @@
+{
+  "segments": [
+    {
+      "kind": "card",
+      "vo": "法案送到白宮桌上，今天不簽，就等於沒了。",
+      "headline": "口袋否決倒數\n法案今天闖關",
+      "tag": "法案倒數日"
+    },
+    {
+      "kind": "chart",
+      "vo": "標普期貨漲0.27%、那斯達克漲0.30%，四大期貨全翻紅，對照昨天那斯達克重挫1.08%，今天盤前先喘口氣。",
+      "chart_id": "c1",
+      "title": "期貨全翻紅",
+      "stat": "+0.30%",
+      "stat_label": "那斯達克期貨"
+    },
+    {
+      "kind": "chart",
+      "vo": "台灣加權重挫3.62%，領跌隔夜亞股——台積電權重最重，消化晶片重挫的速度慢了一拍。南韓KOSPI反彈1.09%、歐股普遍走高。",
+      "chart_id": "c2",
+      "title": "台灣領跌亞股",
+      "stat": "-3.62%",
+      "stat_label": "台灣加權"
+    },
+    {
+      "kind": "dialogue",
+      "title": "國會vs白宮",
+      "lines": [
+        {
+          "speaker": "國會",
+          "voice": "a",
+          "text": "331比0，全票過關。"
+        },
+        {
+          "speaker": "白宮",
+          "voice": "b",
+          "text": "嗯，知道了。"
+        },
+        {
+          "speaker": "國會",
+          "voice": "a",
+          "text": "十天不簽，就等於沒過……"
+        },
+        {
+          "speaker": "白宮",
+          "voice": "b",
+          "text": "那再想想。"
+        }
+      ],
+      "vo": "參眾兩院全票過關，白宮卻遲遲不表態——十天內沒簽字，等同直接讓法案作廢。"
+    },
+    {
+      "kind": "card",
+      "vo": "荷姆茲海峽這幾天又接連傳出油輪遇襲，地緣風險溢價一回神，國際油價跟著蠢蠢欲動。",
+      "headline": "海峽又遇襲\n原油蓄勢反彈",
+      "tag": "地緣風險回溫"
+    },
+    {
+      "kind": "chart",
+      "vo": "殖利率曲線隱含，兩年後政策利率還要看向4.86%，比現在的3.88%再高快1個百分點，升息故事還沒講完。",
+      "chart_id": "c3",
+      "title": "政策路徑未鬆手",
+      "stat": "4.86%",
+      "stat_label": "2年隱含利率"
+    },
+    {
+      "kind": "chart",
+      "vo": "耶誕週數據全部提前一天，今天12/23一次公布11月PCE、GDP終值與耐久財，核心PCE估年增3.3%出頭。晶片法案也卡在10天的簽署倒數。",
+      "chart_id": "c4",
+      "title": "耶誕前拼圖",
+      "stat": "12/23",
+      "stat_label": "PCE公布日"
+    },
+    {
+      "kind": "card",
+      "vo": "別人慌的時候，我連筆都沒拿。",
+      "headline": "別人慌的時候\n我連筆都沒拿",
+      "tag": "巴菲特 不知道有沒有說過"
+    }
+  ],
+  "charts": [
+    {
+      "id": "c1",
+      "module": "index_overnight_grid",
+      "params": {}
+    },
+    {
+      "id": "c2",
+      "module": "global_equity_overnight",
+      "params": {}
+    },
+    {
+      "id": "c3",
+      "module": "fed_path",
+      "params": {}
+    },
+    {
+      "id": "c4",
+      "module": "catalyst_timeline",
+      "params": {
+        "title": "耶誕前最後拼圖",
+        "events": [
+          {
+            "date": "12/23",
+            "label": "11月PCE、GDP終值",
+            "highlight": true
+          },
+          {
+            "date": "12/23",
+            "label": "耐久財訂單",
+            "highlight": false
+          },
+          {
+            "date": "12/24",
+            "label": "耶誕節提前收盤",
+            "highlight": false
+          },
+          {
+            "date": "12/25",
+            "label": "耶誕節休市",
+            "highlight": false
+          },
+          {
+            "date": "待定",
+            "label": "晶片法案簽署期限",
+            "highlight": true
+          }
+        ]
+      }
+    }
+  ],
+  "coverage_gaps": [
+    "想做一張『白宮簽署倒數計時器』的政策追蹤圖，現有模組庫沒有對應的立法時程圖，暫用catalyst_timeline頂著。"
+  ],
+  "gags": [
+    "開場『口袋否決倒數』的懸念鉤子，呼應法案今天必須送到白宮才躲得過不經正式否決的期限",
+    "國會vs白宮的對話體，用『十天不簽就等於沒過……那再想想』做反差，呼應白宮一貫的不表態",
+    "金句卡『別人慌的時候，我連筆都沒拿』改編自巴菲特，callback白宮『再想想』的拖延梗"
+  ]
+}
