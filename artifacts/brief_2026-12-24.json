@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-24",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7378.44,
+      "overnight_pct": 0.86,
+      "drivers": [
+        "標普500上一交易日（12/23）收7378.44點，漲0.86%，是連續第二個交易日上漲，主要動能來自週一（12/22）重挫後反彈的晶片股；同一天稍早公布的11月核心PCE年增3.4%，創2023年11月以來新高，市場仍選擇無視熱的通膨數據。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 25028.96,
+      "overnight_pct": 1.16,
+      "drivers": [
+        "那斯達克綜合指數收25028.96點，漲1.16%，是四大指數裡漲最多的——晶片權重最重的指數對輝達、博通從週一重挫反彈的力道最敏感，科技股是當天表現最好的類股之一。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50106.46,
+      "overnight_pct": 0.68,
+      "drivers": [
+        "道瓊工業指數收50106.46點，漲0.68%，漲幅相對保守，反映科技權值股的反彈力道對道瓊指數的拉抬效果比對那斯達克小。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2688.78,
+      "overnight_pct": 0.45,
+      "drivers": [
+        "羅素兩千收2688.78點，漲0.45%，是四大指數裡漲最少的；同一天公布的第三季GDP終值上修到4.3%，加上核心PCE轉熱，對升息路徑最敏感的中小型股漲幅相對保守。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約21.0%，波動目標槓桿約0.71倍，3倍槓桿的年化波動耗損約19.9%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克綜合指數已實現波動率約27.0%，四大指數裡最高，合理槓桿被壓到最低、約0.56倍，3倍槓桿的年化波動耗損逼近32.7%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約18.0%，相對最低，合理槓桿約0.83倍，3倍槓桿的年化波動耗損約14.6%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約18.9%，合理槓桿約0.79倍，3倍槓桿的年化波動耗損約16.1%。"
+    }
+  ],
+  "regime": {
+    "vol": "low",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "mixed"
+  },
+  "items": [
+    {
+      "headline": "核心PCE飆上3.4%創三年新高，股市卻照樣大漲",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "上一交易日（12/23）公布的11月核心PCE年增3.4%，是2023年11月以來最高，整體PCE年增3.8%，雙雙比市場預期更熱；第三季GDP終值同步上修到4.3%，兩份數據理論上都該坐實Fed繼續升息的路徑，但美股當天不跌反漲。對一般投資人來說，這代表『higher-for-longer』格局沒有被捅破，10年期公債殖利率今天續在5.03%附近，股市的樂觀主要來自晶片股反彈，不是通膨真的降溫。",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/business/2026/12/23/core-pce-inflation-hits-3-year-high-fed-weighs-more-rate-hikes/"
+        },
+        {
+          "url": "https://globalsignalorg.substack.com/p/core-inflation-hit-a-three-year-high"
+        }
+      ]
+    },
+    {
+      "headline": "晶片股從週一重摔中反彈，那指漲1.16%、輝達領漲",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "週一（12/22）晶片股因出口管制法案通過與標普調降輝達信評重摔，輝達單日跌約4.6%；上一交易日（12/23）輝達反彈逾3%、博通同步走高，帶動那斯達克漲1.16%領先四大指數，今天盤前這股反彈力道延續、那斯達克期貨再漲1.82%。對一般投資人來說，這是AI/半導體『窄且不穩』這條主線今年反覆出現的劇本——同一批公司，同一週內可以先重摔逾4%、隔天又反彈逾3%，法案本身的不確定性並沒有消失。",
+      "sources": [
+        {
+          "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+        },
+        {
+          "url": "https://en.bloomingbit.io/feed/news/127238"
+        }
+      ]
+    },
+    {
+      "headline": "晶片出口法案仍未簽署，口袋否決倒數進入本週尾聲",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "參眾兩院331比0全票通過的《出口管制現代化法案》已送交白宮，川普被問到是否簽署時仍只說『看情況』，並向媒體表示這部法案可能讓晶片股重挫、不利晶片產業；由於本屆國會即將休會，若他不在期限內簽署，等同口袋否決讓法案自動作廢。對一般投資人來說，這代表晶片股這波反彈是建立在法案結果未知的前提上，不是風險已經解除。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
+        }
+      ]
+    },
+    {
+      "headline": "耶誕夜半日盤：大型股全面反彈，VIX降到15.6",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 2,
+      "confidence": "confirmed",
+      "audience_value": "今天是耶誕夜，美股將提前在美東下午1點收盤，週五耶誕節休市；VIX降到15.59，是這星期的低點，交投清淡加上晶片股反彈，讓市場呈現『無視壞消息』的假期情緒。對一般投資人來說，這種清淡量能下的反彈，持續性通常不如正常交易日的反彈來得可靠，值得留意下週一（12/28）恢復正常交易後的真實動向。",
+      "sources": []
+    }
+  ],
+  "catalysts": [
+    "晶片出口管制法案簽署倒數進入尾聲：川普仍未表態，若未在期限內簽署，國會休會後將形同口袋否決讓法案自動作廢。",
+    "今天（12/24）美股因耶誕夜提前於美東下午1點收盤，週五（12/25）耶誕節休市，下一個完整交易日是下週一（12/28）。",
+    "持續關注：晶片股這波反彈能否延續，或是這星期反覆出現的『暴跌—反彈』劇本又一次夭折。",
+    "10年期公債殖利率站上5.03%附近，持續驗證Fed在熱的PCE/GDP數據後維持鷹派路徑。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "法案沒簽字，輝達盤前先衝了4%"
+}
