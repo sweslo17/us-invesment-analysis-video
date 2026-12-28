@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-28",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7430.93,
+      "overnight_pct": 0.72,
+      "drivers": [
+        "標普500在耶誕夜（12/24）半日盤收7430.93點，漲0.72%，寫下歷史新高，連續第二個交易日上漲；動能來自大型科技股續強與美中貿易休兵延長六個月的消息，清淡的假期量能下市場選擇樂觀收尾。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 25187.15,
+      "overnight_pct": 0.63,
+      "drivers": [
+        "那斯達克綜合指數耶誕夜收25187.15點，漲0.63%，同樣靠科技權值股撐盤，延續上一交易日（12/23）晶片股從重挫中反彈的力道。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50539.15,
+      "overnight_pct": 0.88,
+      "drivers": [
+        "道瓊工業指數耶誕夜大漲0.88%、收50539.15點，是四大指數裡漲最多的，創歷史新高，反映非科技權值股在假期氣氛下同步走強。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2701.4,
+      "overnight_pct": 0.47,
+      "drivers": [
+        "羅素兩千收2701.40點，漲0.47%，漲幅相對保守，對利率最敏感的中小型股在10年期公債殖利率仍卡在5%上方時，漲勢自然比大型股保守。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約21.1%，波動目標槓桿約0.71倍，3倍槓桿的年化波動耗損約20.0%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克綜合指數已實現波動率約26.8%，四大指數裡最高，合理槓桿被壓到最低、約0.56倍，3倍槓桿的年化波動耗損逼近32.3%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約18.2%，相對最低，合理槓桿約0.82倍，3倍槓桿的年化波動耗損約14.9%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約18.8%，合理槓桿約0.80倍，3倍槓桿的年化波動耗損約15.9%。"
+    }
+  ],
+  "regime": {
+    "vol": "normal",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "broad"
+  },
+  "items": [
+    {
+      "headline": "說好要簽的法案，川普甩手不簽，晶片出口管制照樣變成法律",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "川普12/24才說會簽署參眾兩院331比0通過的《出口管制現代化法案》，今天卻公開反悔，改口稱這部法案「壞又危險」，選擇不簽署、讓它直接自動生效成為法律；美光、英特爾、超微、輝達今天盤前全數下跌超過2%，博通跌約1.1%。對一般投資人來說，這不是先前討論的『口袋否決』（法案自動作廢），而是相反的結果——法案照樣生效，只是換了一種『不沾鍋』的政治姿態，AI/半導體供應鏈的出口規則不確定性並沒有解除，反而多了一層『連總統自己都不想背書』的疑慮。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+        },
+        {
+          "url": "https://coincodex.com/article/97549/stock-market-today-dow-sp-500-nasdaq-futures-fall-as-us-strikes-cuba-and-trump-lets-china-chip-curbs-become-law"
+        },
+        {
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
+        }
+      ]
+    },
+    {
+      "headline": "美軍突襲古巴哈瓦那軍事設施，地緣風險添一條西半球新戰線",
+      "horizon": "ST",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "川普今天稍早在社群平台證實，美軍對古巴哈瓦那的軍事設施發動「精準打擊」，目標是瓦解古巴的攻擊性無人機與飛彈計畫，並稱行動「完全成功」；古巴外交部譴責這是侵略行為，伊朗、俄羅斯同步表態譴責，但川普向媒體表示不預期會有後續行動。對一般投資人來說，這是今年追蹤的地緣風險首次從中東（伊朗、荷姆茲海峽）之外，冒出一條獨立的西半球新戰線，但目前股市期貨與油價對這則消息反應相對平淡，真正把VIX、期貨往下拉的還是同一天爆出的晶片法案消息。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+        },
+        {
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-military-launched-precision-strike-against-cuba"
+        }
+      ]
+    },
+    {
+      "headline": "VIX一口氣跳升15.8%，10年期公債殖利率仍卡在5%上方",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "VIX從上一交易日的14.82跳升15.8%來到17.16，10年期公債殖利率維持在5.03%左右，連假前就已站上整數大關；市場隱含明年1月Fed再升息一碼的機率落在85%到89%之間。對一般投資人來說，這代表假期前「無視熱數據」的樂觀氣氛，碰上今天的晶片法案與古巴消息，恐慌情緒小幅回升，而『higher-for-longer』的利率格局完全沒有被耶誕夜的樂觀行情打破。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        }
+      ]
+    },
+    {
+      "headline": "南韓KOSPI重挫逾2%，亞股晶片鏈領跌、歐股卻幾乎沒事",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "隔夜南韓KOSPI重挫2.34%、香港恆生跌1.38%、日經與台灣加權小跌，記憶體與晶片供應鏈權重最重的市場賣壓最深；但歐洲STOXX50、德國DAX、英國富時幾乎打平甚至小漲。對一般投資人來說，這證實今天的賣壓是『晶片法案』這個特定題材驅動，而不是全面性的風險趨避——AI/半導體『窄且不穩』這條主線，又換了一次地域版本的分裂。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "晶片出口管制法案已在川普不簽署的情況下自動生效成法律，市場正消化半導體供應鏈下一步的合規與中國反制動作。",
+    "美軍突襲古巴哈瓦那軍事設施，後續古巴、俄羅斯、伊朗是否有進一步回應或反制值得留意。",
+    "本週三（12/30）Fed公布12月FOMC會議紀要，是驗證市場『明年1月近九成機率再升息』定價的下一塊拼圖。",
+    "荷姆茲海峽水雷攻擊持續，伊拉克因什葉民兵威脅進入最高戒備，中東地緣風險線沒有緩解。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "晶片法案不簽也生效，美光、英特爾盤前先跌2%"
+}
