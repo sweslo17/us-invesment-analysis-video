@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-29",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7418.97,
+      "overnight_pct": -0.16,
+      "drivers": [
+        "標普500上一交易日（12/28）收7418.97點，跌0.16%，是晶片出口管制法案在川普不簽署下自動生效、加上美軍空襲古巴哈瓦那軍事設施這兩則消息同一天夾擊的結果；盤中一度跌更深，尾盤靠逢低買盤收斂跌幅。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 25090.63,
+      "overnight_pct": -0.38,
+      "drivers": [
+        "那斯達克綜合指數收25090.63點，跌0.38%，科技權值股領跌；輝達、英特爾、美光盤中一度重摔逾1%，費城半導體指數早盤跌約1.3%，尾盤同樣收斂部分跌幅。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50481.92,
+      "overnight_pct": -0.11,
+      "drivers": [
+        "道瓊工業指數收50481.92點，跌0.11%，是四大指數裡跌幅最小的，非科技權值股受晶片題材衝擊相對有限。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2692.19,
+      "overnight_pct": -0.34,
+      "drivers": [
+        "羅素兩千收2692.19點，跌0.34%，中小型股同步走弱，10年期公債殖利率重新逼近5%上方的壓力沒有緩解。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約20.4%，波動目標槓桿約0.73倍，3倍槓桿的年化波動耗損約18.8%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克綜合指數已實現波動率約25.9%，四大指數裡最高，合理槓桿被壓到最低、約0.58倍，3倍槓桿的年化波動耗損逼近30.1%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約17.7%，相對最低，合理槓桿約0.85倍，3倍槓桿的年化波動耗損約14.1%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約17.7%，合理槓桿約0.85倍，3倍槓桿的年化波動耗損約14.1%。"
+    }
+  ],
+  "regime": {
+    "vol": "normal",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "mixed"
+  },
+  "items": [
+    {
+      "headline": "晶片出口法案生效疊加古巴空襲，美股四大指數同步收黑",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "上一交易日（12/28）川普確認不簽署《出口管制現代化法案》、讓它自動生效成為法律，同一天美軍又空襲古巴哈瓦那軍事設施，雙重消息夾擊下那斯達克收跌0.38%、標普跌0.16%，晶片股（輝達、英特爾、美光）領跌，費城半導體指數早盤一度跌約1.3%。對一般投資人來說，這代表AI/半導體供應鏈的出口規則不確定性尚未解除，是今天亞股與美股本土分裂行情的直接起點。",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+        },
+        {
+          "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+        }
+      ]
+    },
+    {
+      "headline": "亞股記憶體全面反彈，南韓、台灣大漲近2%，但只收復一半跌幅",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "隔夜南韓KOSPI大漲1.98%收5238.44點、台灣加權指數衝2.28%收38774.44點、日經重返六萬點，記憶體概念股領漲；但分析師指出，三星電子、SK海力士只收復上一交易日跌幅的一半左右，更像是『晶片法案利空已提前反映』的超賣反彈，而非風險真正解除，韓股下午還出現散戶買盤承接外資賣壓的現象。對一般投資人來說，這是AI/半導體『窄且不穩』主線又一次換成地域版本的分裂——亞股先彈、美股本土期貨卻還謹慎。",
+      "sources": [
+        {
+          "url": "https://invezz.com/news/2026/12/29/kospi-surges-above-5200-why-investors-are-ignoring-trumps-chip-curbs/"
+        },
+        {
+          "url": "https://chipdispatch.com/articles/taiex-rebounds-2-4-as-chip-stocks-recover-ahead-of-us-export-curbs"
+        },
+        {
+          "url": "https://www.financialmarkets.com/article/asian-chip-stocks-rebounded-but-samsung-and-sk-hynix-won-back-only-about-half-of"
+        }
+      ]
+    },
+    {
+      "headline": "美股晶片股今天盤前續跌，量子運算股逆勢走強",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "今天美股期貨盤前偏弱（標普期貨跌0.13%、那指期貨跌0.38%、羅素兩千期貨跌0.31%），英特爾、美光、超微盤前仍各跌約1%，顯示美股本土對晶片法案的疑慮比亞股更深；同一時間量子運算類股逆勢走高，IonQ、Aveanna等即將納入S&P指數成分股的個股盤前大漲6%到7%。對一般投資人來說，這代表賣壓依然集中在晶片供應鏈本身，不是科技股全面性的風險趨避。",
+      "sources": [
+        {
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262364118-us-equity-futures-slip-quantum-computing-cohort-bucks-weakness-tradingkey"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4687074-biggest-stock-movers-tuesday-ionq-aveanna-healthcare-climb-ahead-of-sp-index-inclusions"
+        }
+      ]
+    },
+    {
+      "headline": "VIX小漲3.8%、10年期殖利率重新站上5.04%，市場押注明年1月再升一碼機率近85%",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "VIX上一交易日收16.02，較前一交易日上漲3.8%，仍遠低於歷史恐慌區間；10年期公債殖利率卻維持在5.04%附近、連三個交易日沒有鬆手。期貨市場目前把明年1月27、28日FOMC會議再升一碼的機率定價在約85%左右。對一般投資人來說，這代表股市情緒相對淡定，但債市對『higher-for-longer』的定價完全沒有鬆動，明天（12/30）公布的12月FOMC會議紀要，是驗證這個機率的下一塊拼圖。",
+      "sources": [
+        {
+          "url": "https://www.cointribune.com/en/fed-markets-price-in-an-85-chance-of-another-rate-hike-in-january/"
+        },
+        {
+          "url": "https://financefeeds.com/fed-hike-in-january-polymarket-bettors-put-the-probability-at-82-5/"
+        },
+        {
+          "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "美東上午10點公布12月諮商會消費者信心指數，是FOMC紀要前最後一塊軟數據。",
+    "美東下午2點公布10月S&P/Case-Shiller房價指數（市場預期年增約2.4%、月增約-0.2%）。",
+    "明天（12/30）美東下午2點Fed公布12月FOMC會議紀要，市場押注明年1月再升一碼機率約85%，是驗證這個定價的下一個關鍵點。",
+    "晶片出口管制法案已自動生效，市場持續關注中國反制動作與轉口合規後續發展。",
+    "美軍空襲古巴哈瓦那軍事設施後，古巴、俄羅斯、伊朗是否有進一步回應仍待觀察。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "台股大漲2.28%，美股晶片股卻還在踩煞車"
+}
