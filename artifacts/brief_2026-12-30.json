@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-30",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7393.4,
+      "overnight_pct": -0.35,
+      "drivers": [
+        "標普500上一交易日（12/29）收7393.40點，跌0.35%，是連兩個交易日收黑；美光重挫逾4%領跌科技股，10年期公債殖利率彈升到5.064%、連三個交易日守在5%整數大關之上。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24936.33,
+      "overnight_pct": -0.59,
+      "drivers": [
+        "那斯達克綜合指數收24936.33點，跌0.59%，是四大指數裡跌幅最深的；美光因市場擔憂記憶體漲價動能放緩重摔逾4%，拖累科技權值股。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 50455.94,
+      "overnight_pct": -0.05,
+      "drivers": [
+        "道瓊工業指數收50455.94點，跌0.05%，幾乎打平，非科技權值股受記憶體股賣壓衝擊相對有限。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2686.33,
+      "overnight_pct": -0.23,
+      "drivers": [
+        "羅素兩千收2686.33點，跌0.23%，中小型股同步偏弱，殖利率升破5%的壓力持續壓在利率敏感資產身上。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約20.4%，波動目標槓桿約0.74倍，3倍槓桿的年化波動耗損約18.6%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克綜合指數已實現波動率約25.6%，四大指數裡最高，合理槓桿被壓到最低、約0.59倍，3倍槓桿的年化波動耗損逼近29.4%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約17.7%，相對最低，合理槓桿約0.85倍，3倍槓桿的年化波動耗損約14.1%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約17.7%，合理槓桿約0.85倍，3倍槓桿的年化波動耗損約14.1%。"
+    }
+  ],
+  "regime": {
+    "vol": "normal",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "mixed"
+  },
+  "items": [
+    {
+      "headline": "FOMC十二月會議紀要今天下午登場，市場已押注85%機率明年1月再升一碼",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "今天美東下午2點，Fed將公布12月8-9日FOMC會議紀要，是驗證市場目前定價——明年1月27、28日再升一碼機率約85%——是否站得住腳的下一塊拼圖。對一般投資人來說，這代表『higher-for-longer』格局短期內不會因為年末清淡交投而鬆動，真正的裁判要看紀要內容是否坐實鷹派分裂。",
+      "sources": [
+        {
+          "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/36823896/s-p-futures-tread-water-ahead-of-fomc-meeting-minutes"
+        }
+      ]
+    },
+    {
+      "headline": "美光重挫逾4%拖累那斯達克，10年期殖利率彈升到5.064%",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "confirmed",
+      "audience_value": "上一交易日（12/29）美光因市場擔憂記憶體漲價動能放緩重摔，拖累那斯達克收跌0.59%；同一天10年期公債殖利率彈升到5.064%，加上一場疲弱的公債標售，利率敏感資產持續承壓，十一大類股裡只有能源逆勢收紅。對一般投資人來說，這代表AI/半導體『窄且不穩』與Fed『higher-for-longer』這兩條既有主線，今天沒有任何一條真正緩解。",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+        },
+        {
+          "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
+        }
+      ]
+    },
+    {
+      "headline": "晶片出口管制法案明年元旦生效，中國商務部揚言反制但尚未公布清單",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "developing",
+      "audience_value": "川普放任《出口管制現代化法案》（整合AI Overwatch Act、Chip Security Act、MATCH Act）在未簽署下自動生效，預計2027年1月1日上路，鎖定先進AI晶片流向中國的出口監督；中國商務部回應將『堅決反制』，但目前還沒公布具體反制清單。對一般投資人來說，這是AI/半導體『窄且不穩』主線新增的政策變數，隔夜南韓KOSPI記憶體股續跌0.91%，顯示市場還在消化這個懸而未決的風險。",
+      "sources": [
+        {
+          "url": "https://washingtontimes.com/news/2026/dec/28/know-new-us-chip-export-curbs-would-affect-china-world"
+        },
+        {
+          "url": "https://tribune.com.pk/story/2647403/china-vows-to-retaliate-against-us-chip-export-controls"
+        }
+      ]
+    },
+    {
+      "headline": "美軍空襲古巴後川普稱是『第一階段』，油價反應平淡",
+      "horizon": "MT",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "confirmed",
+      "audience_value": "美軍上週一（12/28）空襲古巴哈瓦那港口的軍事設施，川普稱這只是『第一階段』、不排除後續行動，古巴官方則呼籲民眾到美國大使館前抗議。油價短暫跳升後迅速回吐，因為古巴本身是石油淨進口國，實際供應風險仍集中在荷姆茲海峽；對一般投資人來說，這是地緣風險線新增的一個戰場，但目前對能源與股市的實際衝擊都相對有限。",
+      "sources": [
+        {
+          "url": "https://www.ibtimes.co.uk/us-airstrikes-havana-port-residents-flee-1841409"
+        },
+        {
+          "url": "https://www.bairdmaritime.com/shipping/tankers/oil-prices-drop-despite-brief-spike-after-us-strike-on-cuba"
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "美東下午2點公布12月（12/8-9）FOMC會議紀要，市場目前押注明年1月27、28日再升一碼機率約85%。",
+    "晶片出口管制法案（整合AI Overwatch Act、Chip Security Act、MATCH Act）預計2027年1月1日生效，市場持續關注中國具體反制清單。",
+    "美軍空襲古巴後，川普稱不排除後續行動；古巴、俄羅斯是否有進一步回應仍待觀察。",
+    "年末假期交投清淡，10年期公債殖利率能否守在5%之上，是今天盤中觀察重點。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "FOMC紀要下午見真章，85%升息機率是真是假"
+}
