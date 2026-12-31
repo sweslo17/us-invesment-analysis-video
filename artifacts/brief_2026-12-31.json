@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-31",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "level": 7331.44,
+      "overnight_pct": -0.84,
+      "drivers": [
+        "標普500上一交易日（12/30）收7331.44點，跌0.84%，是連三個交易日收黑；FOMC十二月會議紀要顯示官員幾乎全數支持繼續升息，甚至有兩位主張一次升兩碼，10年期公債殖利率連三個交易日守在5%之上。"
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "level": 24729.82,
+      "overnight_pct": -0.83,
+      "drivers": [
+        "那斯達克綜合指數收24729.82點，跌0.83%，輝達、蘋果、Meta等權值股同步收黑，但這次賣壓不是科技股獨跌——標普500成分股裡高達86%同步收黑，是廣度極窄的一次全面性下跌。"
+      ]
+    },
+    {
+      "name": "道瓊工業指數",
+      "level": 49962.51,
+      "overnight_pct": -0.97,
+      "drivers": [
+        "道瓊工業指數收49962.51點，跌0.97%，是四大指數裡跌幅第二深的，顯示這次賣壓不只集中在科技權值股，傳產與工業類股同樣承壓。"
+      ]
+    },
+    {
+      "name": "Russell 2000",
+      "level": 2645.18,
+      "overnight_pct": -1.52,
+      "drivers": [
+        "羅素兩千收2645.18點，跌1.52%，是四大指數裡跌幅最深的，對利率最敏感的中小型股，在殖利率卡在5%之上的環境下持續承壓。"
+      ]
+    }
+  ],
+  "leverage_context": [
+    {
+      "market": "S&P 500",
+      "edu_note": "標普500近20日已實現波動率約20.4%，波動目標槓桿約0.74倍，3倍槓桿的年化波動耗損約18.7%。"
+    },
+    {
+      "market": "Nasdaq Composite",
+      "edu_note": "那斯達克綜合指數已實現波動率約25.4%，四大指數裡最高，合理槓桿被壓到最低、約0.59倍，3倍槓桿的年化波動耗損逼近28.9%。"
+    },
+    {
+      "market": "道瓊工業指數",
+      "edu_note": "道瓊工業指數已實現波動率約18.0%，相對最低，合理槓桿約0.83倍，3倍槓桿的年化波動耗損約14.5%。"
+    },
+    {
+      "market": "Russell 2000",
+      "edu_note": "羅素兩千已實現波動率約18.2%，合理槓桿約0.82倍，3倍槓桿的年化波動耗損約15.0%。"
+    }
+  ],
+  "regime": {
+    "vol": "normal",
+    "rates": "rising",
+    "stock_bond_corr": "negative",
+    "breadth": "narrow"
+  },
+  "items": [
+    {
+      "headline": "FOMC十二月紀要坐實鷹派，標普收黑連三天、86%成分股一起收紅翻黑",
+      "horizon": "ST",
+      "vs_thesis": "confirms",
+      "materiality": 5,
+      "confidence": "confirmed",
+      "audience_value": "昨天（12/30）公布的12月8-9日FOMC會議紀要顯示，決策是12-0全數通過（比10月那次10-2的分裂更一致），而且「幾乎所有」官員認為後續還要再升息，甚至有兩位當時主張一次升兩碼；市場解讀為比預期更鷹，標普500應聲收黑連三天，高達86%的成分股同步收跌，不是單純科技股獨跌，是全面性的賣壓。對一般投資人來說，這代表Fed「higher-for-longer」這條既有主線沒有任何鬆動跡象，反而被官方紀要坐實得更深。",
+      "sources": [
+        {
+          "url": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps",
+          "ts": null
+        },
+        {
+          "url": "https://www.newsbreak.com/the-associated-press-510077/5099655338058-how-major-us-stock-indexes-fared-wednesday-12-30-2026",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "晶片出口管制法案明天（1/1）生效，中國反制清單未公布，1/10稀土暫緩期滿才是真正考驗",
+      "horizon": "MT",
+      "vs_thesis": "confirms",
+      "materiality": 4,
+      "confidence": "developing",
+      "audience_value": "川普讓《出口管制現代化法案》（整合AI Overwatch Act、Chip Security Act、MATCH Act）不簽署、也不否決，直接自動成為法律，明天（1/1）正式上路，鎖定先進AI晶片流向中國的出口監督。中國商務部已揚言「堅決反制」，據報正評估擴大稀土出口管制甚至禁令，但截至目前還沒有公布具體清單——分析師認為北京現有的稀土管制暫緩期要到1月10日才屆滿，那才是雙方攤牌的第一個真正時間點。對一般投資人來說，這把AI/半導體「窄且不穩」這條既有主線，又往後推了一格新的政策倒數。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+          "ts": null
+        },
+        {
+          "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+          "ts": null
+        }
+      ]
+    },
+    {
+      "headline": "今天是2026年最後一個交易日，標普有機會寫下1928年以來首見的怪紀錄",
+      "horizon": "MT",
+      "vs_thesis": "new",
+      "materiality": 3,
+      "confidence": "developing",
+      "audience_value": "根據Carson Group的統計，美股歷史上從沒有一年同時出現「八個月下跌、全年卻仍是正報酬」的組合（現有紀錄是1976、1984、2005年的七個下跌月）；12月24日收盤時12月原本還是上漲的，但最後幾個交易日（含FOMC紀要這次賣壓）如果讓12月翻黑，2026年就會寫下這個近百年沒見過的紀錄。對一般投資人來說，這提醒了一件事：全年帳面是正是負，往往要等到最後一個交易日才真正定案，年底的淡定行情不代表沒有風險。",
+      "sources": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/8-losing-months-and-still-a-winning-year-it-would-be-an-sp-500-first-since-at-least-1928/",
+          "ts": null
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    "今天是2026年最後一個交易日，美股明天（1/1）因新年假期休市，下週一（1/4）才開盤。",
+    "出口管制現代化法案明天（1/1）正式生效，市場關注中國是否同步公布反制清單；分析師認為1月10日中國稀土出口管制暫緩期屆滿，才是雙方攤牌的第一個真正時間點。",
+    "10年期公債殖利率連三個交易日守在5%之上（今日5.056%），FOMC十二月紀要顯示官員幾乎全數支持繼續升息，市場關注殖利率能否持續守在5%之上。",
+    "年末最後一個交易日，留意是否有年末部位調整（window dressing）帶來的額外波動。"
+  ],
+  "thesis_delta": {
+    "changed": false,
+    "summary": null,
+    "horizon": null
+  },
+  "lead_horizon": "ST",
+  "title_hook": "標普封關日，賭一個1928年以來沒見過的紀錄"
+}
